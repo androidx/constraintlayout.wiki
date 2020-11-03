@@ -3,7 +3,7 @@
 ## Include files
 
 Tag: **Include**  
-Attributes: **ConstraintSet **  
+Attributes: **ConstraintSet**  
 
 Allows including a ConstraintSet from a different file. 
 A constraint set file starts with the <ConstraintSet> tag.
