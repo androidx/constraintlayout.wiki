@@ -6,7 +6,7 @@ Attributes: **ConstraintSet **
 
 Allows including a ConstraintSet from a different file. 
 A constraint set file starts with the <ConstraintSet> tag.
-e.g.
+e.g.\n
 `<Include motion:constraintSet="@xml/file" /> `
 `// load the ConstraintSet file res/xml/file.xml`
 
@@ -15,7 +15,7 @@ Tag: Transition
 Attributes: startConstraintSet, endConstraintSet
 
 motion:**startConstraintSet** & motion:**endConstraintSet**  now support @xmll/
-E.g.
+E.g.\n
 `<Transition motion:endConstraintSet=@xml/file />`
 Load the ConstraintSet file res/xml/file.xml
 The ConstraintSet found in that file will be used as the endConstraintSet
@@ -30,8 +30,8 @@ Takes the same argument as Constraint except the ones that provide anchors ( lay
 The Constraints are set to all the parent constraints but changed but adding these.
 It is useful when you are simply changing a margin etc in the parameters. 
 If you are changing where a view is anchored you need to use the <Constraint> 
-
-`E.g. `
+\n
+E.g.
          `<ConstraintOverride`
             `android:id="@+id/button"`
             `motion:layout_constraintHorizontal_bias="0" />`
