@@ -6,9 +6,10 @@ Attributes: **ConstraintSet **
 
 Allows including a ConstraintSet from a different file. 
 A constraint set file starts with the <ConstraintSet> tag.
-e.g.\n
-`<Include motion:constraintSet="@xml/file" /> `
-`// load the ConstraintSet file res/xml/file.xml`
+e.g. 
+```<Include motion:constraintSet="@xml/file" /> 
+ // load the ConstraintSet file res/xml/file.xml
+```
 
 ## In Transition  
 Tag: Transition
