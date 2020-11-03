@@ -17,8 +17,10 @@ Tag: Transition
 Attributes: startConstraintSet, endConstraintSet
 
 motion:**startConstraintSet** & motion:**endConstraintSet**  now support @xmll/
-E.g.\n
-`<Transition motion:endConstraintSet=@xml/file />`
+E.g.
+```xml
+<Transition motion:endConstraintSet=@xml/file />`
+```
 Load the ConstraintSet file res/xml/file.xml
 The ConstraintSet found in that file will be used as the endConstraintSet
 (Note from api point of view the id will be the id of the ConstraintSet in that file.) 
@@ -32,12 +34,13 @@ Takes the same argument as Constraint except the ones that provide anchors ( lay
 The Constraints are set to all the parent constraints but changed but adding these.
 It is useful when you are simply changing a margin etc in the parameters. 
 If you are changing where a view is anchored you need to use the <Constraint> 
-\n
+ 
 E.g.
+```xml
          `<ConstraintOverride`
             `android:id="@+id/button"`
             `motion:layout_constraintHorizontal_bias="0" />`
-
+```
 ## Rotational OnSwipe
 Tag: OnSwipe
 Attributes: dragDirection , **rotationCenterId**
@@ -53,8 +56,8 @@ The center of rotation can be defined in one of two ways:
 1.  Attribute motion:rotationCenterId= defines the center of rotation. (The center of the view pointed by that id) 
 1.  The motion:anchorID is a View that is layout_constraintCircle in which case that view is the center of rotation.
 
-`E.g`
+```xml
        `<OnSwipe motion:dragDirection="dragClockwise"`
             `motion:touchAnchorId="@id/earth"`
             `motion:rotationCenterId="@id/sun"/>`
-
+```
