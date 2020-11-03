@@ -1,7 +1,9 @@
 # New features in 2.1
 
 ## <Include>
+
 Tag: **Include**
+
 Attributes: **ConstraintSet **
 
 Allows including a ConstraintSet from a different file. 
@@ -13,11 +15,15 @@ e.g.
 ```
 
 ## In Transition  
+
 Tag: Transition
+
 Attributes: startConstraintSet, endConstraintSet
 
 motion:**startConstraintSet** & motion:**endConstraintSet**  now support @xmll/
+
 E.g.
+
 ```xml
 <Transition motion:endConstraintSet=@xml/file />
 ```
@@ -27,7 +33,9 @@ The ConstraintSet found in that file will be used as the endConstraintSet
 
 
 ## ConstraintOverride
+
 Tag: **ConstraintOverride**
+
 Attributes: same as Constraint except "layout_constraint*_to*Of" attributes
 
 Takes the same argument as Constraint except the ones that provide anchors ( layout_constraintBottom_toBottomOf, layout_constraintEnd_toEndOf etc.) 
@@ -42,7 +50,9 @@ E.g.
             motion:layout_constraintHorizontal_bias="0" />
 ```
 ## Rotational OnSwipe
+
 Tag: OnSwipe
+
 Attributes: dragDirection , **rotationCenterId**
 
 
@@ -63,7 +73,9 @@ The center of rotation can be defined in one of two ways:
 ```
 
 ## ImageFilterView/Button image matrix features 
+
 Tags/class: ImageFilterView, ImageFilterButton
+
 Attributes:  **imagePanX**, **imagePanY**, **imageZoom**, **imageRotate **
 
 * imagePanX = 0 is centered -1 is left, +1 is to the right
@@ -73,7 +85,9 @@ Attributes:  **imagePanX**, **imagePanY**, **imageZoom**, **imageRotate **
 
 
 ## CustomWave shape in keyCycle
+
 Tag: keyCycle
+
 Attributes: waveShape
 
 In addition to sin,cos,bounce etc. motion:waveShape can now take a series of float which describe are points along the wave shape
