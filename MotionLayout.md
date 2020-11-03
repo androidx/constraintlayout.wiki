@@ -2,23 +2,21 @@
 
 ## <Include>
 
-Tag: **Include**
-
-Attributes: **ConstraintSet **
+Tag: **Include**  
+Attributes: **ConstraintSet **  
 
 Allows including a ConstraintSet from a different file. 
 A constraint set file starts with the <ConstraintSet> tag.
-e.g. 
+
+e.g.  
 ```xml
 <Include motion:constraintSet="@xml/file" /> 
  // load the ConstraintSet file res/xml/file.xml
 ```
 
 ## In Transition  
-
-Tag: Transition
-
-Attributes: startConstraintSet, endConstraintSet
+Tag: Transition  
+Attributes: startConstraintSet, endConstraintSet  
 
 motion:**startConstraintSet** & motion:**endConstraintSet**  now support @xmll/
 
@@ -33,27 +31,23 @@ The ConstraintSet found in that file will be used as the endConstraintSet
 
 
 ## ConstraintOverride
-
-Tag: **ConstraintOverride**
-
-Attributes: same as Constraint except "layout_constraint*_to*Of" attributes
+Tag: **ConstraintOverride**  
+Attributes: same as Constraint except "layout_constraint*_to*Of" attributes  
 
 Takes the same argument as Constraint except the ones that provide anchors ( layout_constraintBottom_toBottomOf, layout_constraintEnd_toEndOf etc.) 
 The Constraints are set to all the parent constraints but changed but adding these.
 It is useful when you are simply changing a margin etc in the parameters. 
 If you are changing where a view is anchored you need to use the <Constraint> 
  
-E.g.
+E.g.  
 ```xml
          <ConstraintOverride
             `android:id="@+id/button"
             motion:layout_constraintHorizontal_bias="0" />
 ```
 ## Rotational OnSwipe
-
-Tag: OnSwipe
-
-Attributes: dragDirection , **rotationCenterId**
+Tag: OnSwipe  
+Attributes: dragDirection , **rotationCenterId**  
 
 
 Attribute motion:dragDirection now also takes dragClockwise, dragAnticlockwise 
@@ -73,10 +67,8 @@ The center of rotation can be defined in one of two ways:
 ```
 
 ## ImageFilterView/Button image matrix features 
-
-Tags/class: ImageFilterView, ImageFilterButton
-
-Attributes:  **imagePanX**, **imagePanY**, **imageZoom**, **imageRotate **
+Tags/class: ImageFilterView, ImageFilterButton  
+Attributes:  **imagePanX**, **imagePanY**, **imageZoom**, **imageRotate **  
 
 * imagePanX = 0 is centered -1 is left, +1 is to the right
 * imagePanY = 0 is centered -1 is top, +1 is to the bottom
@@ -85,13 +77,11 @@ Attributes:  **imagePanX**, **imagePanY**, **imageZoom**, **imageRotate **
 
 
 ## CustomWave shape in keyCycle
-
-Tag: keyCycle
-
-Attributes: waveShape
+Tag: keyCycle  
+Attributes: waveShape  
 
 In addition to sin,cos,bounce etc. motion:waveShape can now take a series of float which describe are points along the wave shape
-E.g 
+E.g  
 ```xml
 <KeyCycle motion:waveShape=”spline(0.0, 1.0, -1.0, 0)” />
 ```
