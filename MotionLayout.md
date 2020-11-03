@@ -19,7 +19,7 @@ Attributes: startConstraintSet, endConstraintSet
 motion:**startConstraintSet** & motion:**endConstraintSet**  now support @xmll/
 E.g.
 ```xml
-<Transition motion:endConstraintSet=@xml/file />`
+<Transition motion:endConstraintSet=@xml/file />
 ```
 Load the ConstraintSet file res/xml/file.xml
 The ConstraintSet found in that file will be used as the endConstraintSet
@@ -37,9 +37,9 @@ If you are changing where a view is anchored you need to use the <Constraint>
  
 E.g.
 ```xml
-         `<ConstraintOverride`
-            `android:id="@+id/button"`
-            `motion:layout_constraintHorizontal_bias="0" />`
+         <ConstraintOverride
+            `android:id="@+id/button"
+            motion:layout_constraintHorizontal_bias="0" />
 ```
 ## Rotational OnSwipe
 Tag: OnSwipe
@@ -57,7 +57,27 @@ The center of rotation can be defined in one of two ways:
 1.  The motion:anchorID is a View that is layout_constraintCircle in which case that view is the center of rotation.
 
 ```xml
-       `<OnSwipe motion:dragDirection="dragClockwise"`
-            `motion:touchAnchorId="@id/earth"`
-            `motion:rotationCenterId="@id/sun"/>`
+       <OnSwipe motion:dragDirection="dragClockwise"
+            motion:touchAnchorId="@id/earth"
+            motion:rotationCenterId="@id/sun"/>
+```
+
+## ImageFilterView/Button image matrix features 
+Tags/class: ImageFilterView, ImageFilterButton
+Attributes:  **imagePanX**, **imagePanY**, **imageZoom**, **imageRotate **
+
+* imagePanX = 0 is centered -1 is left, +1 is to the right
+* imagePanY = 0 is centered -1 is top, +1 is to the bottom
+* imageZoom = 1 is scaled to just fit the viewport (all of image visible)
+* imageRotate = 0 is normal rotation is clockwise
+
+
+## CustomWave shape in keyCycle
+Tag: keyCycle
+Attributes: waveShape
+
+In addition to sin,cos,bounce etc. motion:waveShape can now take a series of float which describe are points along the wave shape
+E.g 
+```xml
+<KeyCycle motion:waveShape=”spline(0.0, 1.0, -1.0, 0)” />
 ```
