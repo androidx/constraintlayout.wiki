@@ -42,7 +42,7 @@ If you are changing where a view is anchored you need to use the <Constraint>
 E.g.  
 ```xml
          <ConstraintOverride
-            `android:id="@+id/button"
+            android:id="@+id/button"
             motion:layout_constraintHorizontal_bias="0" />
 ```
 ## Rotational OnSwipe
@@ -85,3 +85,33 @@ E.g
 ```xml
 <KeyCycle motion:waveShape=”spline(0.0, 1.0, -1.0, 0)” />
 ```
+## Quantized motion
+Tag: Constraint, ConstraintOverride, Motion  
+Attributes: waveShape  
+
+Support views moving in discretes steps
+Tags in Constraint, ConstraintOverride, Motion
+* quantizeMotionSteps=n  - break the motion into n steps
+* quantizeMotionPhase
+* quantizeMotionInterpolator
+
+## Dynamic pivot point setting
+Tag: Constraint, ConstraintOverrid, Motion
+Attributes: transformPivotTarget  
+
+transformPivotTarget sets the view pivot point to be the center of the view pointed to by the id.
+
+## KeyCycle/KeyTimeCycle support phase
+Tag: KeyCycle, KeyTimeCycle  
+Attributes: **wavePhase**  
+
+Phase adjust the phase of the cycle
+
+## Transition motionInterpolator enhancements
+Tag: Transition, Motion, Constraint, ConstraintOverrid  
+Attributes: **motionInterpolator**  
+
+Transition motionInterpolator now supports spline(v1, v2, v3,...) and Schlick(x,y)
+
+
+
