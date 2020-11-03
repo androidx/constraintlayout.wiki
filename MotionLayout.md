@@ -1,6 +1,6 @@
 # New features in 2.1
 
-## <Include>
+## Include files
 
 Tag: **Include**  
 Attributes: **ConstraintSet **  
