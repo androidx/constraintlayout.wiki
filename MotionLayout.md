@@ -101,7 +101,7 @@ Attributes: transformPivotTarget
 
 transformPivotTarget sets the view pivot point to be the center of the view pointed to by the id.
 
-## KeyCycle/KeyTimeCycle support phase
+## KeyCycle/KeyTimeCycle support motion:**wavePhase**
 Tag: KeyCycle, KeyTimeCycle  
 Attributes: **wavePhase**  
 
@@ -113,13 +113,15 @@ Attributes: **motionInterpolator**
 
 Transition motionInterpolator now supports spline(v1, v2, v3,...) and Schlick(x,y)
 
-## CustomAttributes support motion:methodName as an alternative to motion:attributeName
+## CustomAttributes support motion:**methodName** 
+
+As an alternative to motion:attributeName you can now use motion:methodName
 
 attributeName="foo" looks for a method named setFoo() where as methodName="foo" would look for foo()
 This allow you to directly call method.
 Also to increase clarity you can use the tag `CustomMethod` it is synonymous with CustomAttributes 
 
-## CustomAttributes support `motion:customReference`
+## CustomAttributes support motion:**customReference**
 
 this can be use to set images etc.
 
