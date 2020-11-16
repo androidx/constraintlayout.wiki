@@ -119,9 +119,23 @@ attributeName="foo" looks for a method named setFoo() where as methodName="foo" 
 This allow you to directly call method.
 Also to increase clarity you can use the tag `CustomMethod` it is synonymous with CustomAttributes 
 
+##CustomAttributes support motion:customReference this can be use to set images etc.
+
+```xml
+     <CustomAttribute motion:attributeName="imageResource"
+        motion:customReference="@drawable/ic_battery"/>
+```
+
 ##KeyTrigger now support custom attributes.
 
-This allow you to call a range of methods to produce a wide range of effects
+This allow you to call a range of methods to produce a wide range of effects.
+
+Normally onNegativeCross="foo" will call the method foo(); 
+Now onNegativeCross="." indicates call the CustomMethods defined within the KeyTrigger tag.  
+(This applies to onNegativeCross, onPositiveCross, onCross)
+
+In the below example the method view.performHapticFeedback(3) is called 
+
 ```xml
  <KeyTrigger 
   motion:framePosition="30"
