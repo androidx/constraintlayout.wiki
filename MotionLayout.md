@@ -113,20 +113,20 @@ Attributes: **motionInterpolator**
 
 Transition motionInterpolator now supports spline(v1, v2, v3,...) and Schlick(x,y)
 
-##CustomAttributes support motion:methodName as an alternative to motion:attributeName
+## CustomAttributes support motion:methodName as an alternative to motion:attributeName
 
 attributeName="foo" looks for a method named setFoo() where as methodName="foo" would look for foo()
 This allow you to directly call method.
 Also to increase clarity you can use the tag `CustomMethod` it is synonymous with CustomAttributes 
 
-##CustomAttributes support motion:customReference this can be use to set images etc.
+## CustomAttributes support motion:customReference this can be use to set images etc.
 
 ```xml
      <CustomAttribute motion:attributeName="imageResource"
         motion:customReference="@drawable/ic_battery"/>
 ```
 
-##KeyTrigger now support custom attributes.
+## KeyTrigger now support custom attributes.
 
 This allow you to call a range of methods to produce a wide range of effects.
 
