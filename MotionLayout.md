@@ -123,7 +123,13 @@ Also to increase clarity you can use the tag `CustomMethod` it is synonymous wit
 
 This allow you to call a range of methods to produce a wide range of effects
 ```xml
- <KeyTrigger motion:framePosition="30"
-                motion:motionTarget="@+id/dial"  motion:onNegativeCross=".">
-                <CustomMethod motion:methodName="performHapticFeedback"   motion:customIntegerValue="3"/>
+ <KeyTrigger 
+  motion:framePosition="30"
+  motion:motionTarget="@+id/view"  
+  motion:onNegativeCross="." >
+     <CustomMethod 
+       motion:methodName="performHapticFeedback"   
+       motion:customIntegerValue="3" />
+ </KeyTrigger>
+
 ```
