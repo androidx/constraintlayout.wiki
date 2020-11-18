@@ -194,5 +194,14 @@ With ViewTransition you can change a single view within MotionLayout.
 * **ifTagSet**  ViewTransition will not run if view.getTag(id) == null
 * **ifTagNotSet**  ViewTransition will not run if view.getTag(id) != null
  
+### <ConstraintOverride> under <ViewTransition>
+**ConstraintOverride** will be applied to the end state of a transition. Note. This will only work in currentState and allStates mode.
 
-This can apply to the current, state all states 
+in allStates mode it will modify all the states within the MotionLayout
+in currentState it only modifies the current state.
+in noState mode it is ignored
+
+### <KeyFrameSet> under <ViewTransition> 
+All KeyFrame types can be use in ViewTransition
+It is particular useful under noState but Warning! Return the view to the original configuration by the end of the KeyFrameSet
+
