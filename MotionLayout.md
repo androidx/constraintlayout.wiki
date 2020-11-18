@@ -185,7 +185,7 @@ With ViewTransition you can change a single view within MotionLayout.
 * **motionTarget** may be used to define the view or collection of views in conjunction with layout_constraintTag
 * **viewTransitionMode** defines 3 major modes of ViewTransition  **currentState**, **allStates** and **noState**. (noState runs asynchronously per view)
 * **onStateTransition** allows the ViewTransition on **actionDown** or **actionUp**
-* **duration** duration of the transition in milliseconds (same as <Transition>)
+* **duration** duration of the transition in milliseconds (same as `<Transition>`)
 * **transitionDisable** allows you to have disabled ViewTransitions which can be enabled with motionLayout.enableViewTransition(id)
 * **pathMotionArc** views move in quarter ellipses (same as <Transition>)
 * **motionInterpolator**  defines how the transition will animate easing (same as <Transition>)
@@ -194,14 +194,14 @@ With ViewTransition you can change a single view within MotionLayout.
 * **ifTagSet**  ViewTransition will not run if view.getTag(id) == null
 * **ifTagNotSet**  ViewTransition will not run if view.getTag(id) != null
  
-### <ConstraintOverride> under <ViewTransition>
+### `<ConstraintOverride>` under `<ViewTransition>`
 **ConstraintOverride** will be applied to the end state of a transition. Note. This will only work in currentState and allStates mode.
 
 in allStates mode it will modify all the states within the MotionLayout
 in currentState it only modifies the current state.
 in noState mode it is ignored
 
-### <KeyFrameSet> under <ViewTransition> 
+### `<KeyFrameSet>`  under `<ViewTransition>` 
 All KeyFrame types can be use in ViewTransition
 It is particular useful under noState but Warning! Return the view to the original configuration by the end of the KeyFrameSet
 
