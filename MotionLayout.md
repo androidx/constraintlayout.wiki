@@ -151,9 +151,9 @@ In the below example the method view.performHapticFeedback(3) is called
  </KeyTrigger>
 
 ```
+# `<ViewTransition>`
 
-## ViewTransition a new tag that enables single view animations within MotionLayout
-
+ViewTransition is a new tag that enables single view animations within MotionLayout.
 With ViewTransition you can change a single view within MotionLayout. 
 
 # The attributes
