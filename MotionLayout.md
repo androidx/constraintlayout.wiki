@@ -1,4 +1,4 @@
-# New features in 2.1
+# New features in 2.1 Alpha 1
 * ViewTransition - Transitions on single views
 * noState ViewTransitions can be launched from KeyTrigger
 * Carousel helper - First Motion Helper (details tbd)
