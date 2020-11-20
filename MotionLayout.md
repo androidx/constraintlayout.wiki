@@ -67,8 +67,16 @@ in noState mode it is ignored
 All KeyFrame types can be use in ViewTransition
 It is particular useful under noState but Warning! Return the view to the original configuration by the end of the KeyFrameSet
 
-## You can Launching ViewTransition from a KeyTrigger if it is of type noState. The transition was run in parellel to the on going transition.
+## `<KeyTrigger>` can now start a ViewTransition 
+
+You can Launching ViewTransition from a KeyTrigger if it is of type noState. The transition was run in parellel to the on going transition.
    It is up to the developer to not provide a ViewTransition that conflicts with the Transition. 
+This adds the following 3 attributes:
+* viewTransitionOnNegativeCross - Fire when going from above the threshold to below threshold or leaving the collision
+* viewTransitionOnPositiveCross - Fire when going from below the threshold to aboge threshold or entering the collision
+* viewTransitionOnCross -Fire when crossing threshold or entering and leaving the collision
+
+
 ```xml
             <KeyTrigger
                 motion:motionTarget="@id/astroid"
