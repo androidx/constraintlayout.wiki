@@ -1,7 +1,7 @@
 # New features in 2.1 Alpha 1
 * ViewTransition - Transitions on single views
 * noState ViewTransitions can be launched from KeyTrigger
-* Carousel helper - First Motion Helper (details tbd)
+* Carousel helper - First Motion Helper (see [doc](https://github.com/androidx/constraintlayout/wiki/Carousel))
 * Include files - constraintSets can be in there own xml files
 * ConstraintOverride - Compact form of Constraint
 * Rotational OnSwipe - Swipe in a circular motion
