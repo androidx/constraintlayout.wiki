@@ -1,5 +1,6 @@
 # New features in 2.1
 * ViewTransition - Transitions on single views
+* noState ViewTransitions can be launched from KeyTrigger
 * Carousel helper - First Motion Helper (details tbd)
 * Include files - constraintSets can be in there own xml files
 * ConstraintOverride - Compact form of Constraint
@@ -66,7 +67,22 @@ in noState mode it is ignored
 All KeyFrame types can be use in ViewTransition
 It is particular useful under noState but Warning! Return the view to the original configuration by the end of the KeyFrameSet
 
+## You can Launching ViewTransition from a KeyTrigger if it is of type noState. The transition was run in parellel to the on going transition.
+   It is up to the developer to not provide a ViewTransition that conflicts with the Transition. 
+```xml
+            <KeyTrigger
+                motion:motionTarget="@id/astroid"
+                motion:framePosition="50"
+                motion:viewTransitionOnPositiveCross="@id/spin" />
 
+            <KeyTrigger
+                motion:motionTarget="inspace"
+                motion:framePosition="50"
+                motion:motion_postLayoutCollision="false"
+                motion:motion_triggerOnCollision="@+id/rocket"
+                motion:viewTransitionOnPositiveCross="@id/shake"
+             />
+```
 # Include files
 
 Tag: **Include**  
