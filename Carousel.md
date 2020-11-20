@@ -15,7 +15,7 @@ If the **start** state corresponds to that base layout, the **previous** state s
 
 ## Transitions
 
-With those three constraintsets defined, we need to create two transitions -- forward and backward -- between the start and next, and start and previous.
+With those three constraintsets defined, we need to create two transitions -- forward and backward -- between the start and next, and start and previous. Typically here, for Carousel we would add an OnSwipe handler to trigger the transitions via a gesture.
 
 ## Adding the Carousel
 
