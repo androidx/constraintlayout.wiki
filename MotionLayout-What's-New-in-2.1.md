@@ -13,6 +13,11 @@
 * KeyTrigger now support custom attributes
 * CustomAttributes support motion:customReference
 
+# New features in 2.1 Alpha 2
+* Support for overshoot interpolators (anticipate, overshoot) 
+* Enhanced MotionHelper support
+ 
+
 # `<ViewTransition>`
 
 ViewTransition is a new tag that enables single view animations within MotionLayout.
@@ -242,3 +247,13 @@ In the below example the method view.performHapticFeedback(3) is called
  </KeyTrigger>
 
 ```
+# Support for interpolators (anticipate, overshoot) 
+
+The spline fitting algorithms have been enhanced to continue past there end points.
+This allows the use of the anticipate and overshoot interpolator.
+
+# Enhanced MotionHelper support
+
+MotionHelpers can now programmatically inject keyframes or Constraintsets.
+This allows motionHelpers to generate behavior using familiar KeyFrame mechanisms  
+Demo MotionHelper **FadeMove** added.
