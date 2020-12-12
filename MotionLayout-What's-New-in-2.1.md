@@ -16,6 +16,7 @@
 # New features in 2.1 Alpha 2
 * Support for overshoot interpolators (anticipate, overshoot) 
 * Enhanced MotionHelper support
+* Add animated update of ConstraintSet to MotionLayout updateStateAnimate(id,cset,duration);
  
 
 # `<ViewTransition>`
@@ -257,3 +258,10 @@ This allows the use of the anticipate and overshoot interpolator.
 MotionHelpers can now programmatically inject keyframes or Constraintsets.
 This allows motionHelpers to generate behavior using familiar KeyFrame mechanisms  
 Demo MotionHelper **FadeMove** added.
+
+# updateStateAnimate(id,cset,duration);
+
+Now you can do a simple animated update of a ConstraintSet.
+
+call updateStateAnimate(int stateId, ConstraintSet set, int duration) 
+to animate the change. 
