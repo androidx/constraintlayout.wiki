@@ -1,11 +1,11 @@
 # New features in 2.1 Alpha 2
 
 ## ConstraintLayout
-# android:layout_width and android:layout_height are now optional, with wrap_content as default behavior
-# new layout_constraintWidth and layout_constraintHeight attributes for expressing dimension constraints
-# supports negative margins for constraints
-# supports baseline to top and baseline to bottom constraints
-# supports baseline margin constraints
+* android:layout_width and android:layout_height are now optional, with wrap_content as default behavior
+* new layout_constraintWidth and layout_constraintHeight attributes for expressing dimension constraints
+* supports negative margins for constraints
+* supports baseline to top and baseline to bottom constraints
+* supports baseline margin constraints
 
 ## MotionLayout
 * Support for overshoot interpolators (anticipate, overshoot) 
