@@ -1,10 +1,24 @@
 # New features in 2.1 Alpha 2
+
+## ConstraintLayout
+# android:layout_width and android:layout_height are now optional, with wrap_content as default behavior
+# new layout_constraintWidth and layout_constraintHeight attributes for expressing dimension constraints
+# supports negative margins for constraints
+# supports baseline to top and baseline to bottom constraints
+# supports baseline margin constraints
+
+## MotionLayout
 * Support for overshoot interpolators (anticipate, overshoot) 
 * Enhanced MotionHelper support
 * Add animated update of ConstraintSet to MotionLayout updateStateAnimate(id,cset,duration);
 * Shared value based ViewTransition
-* MotionLabel - A View for animating single line text
 * scheduleTransitonTo allow you to que a transition to run at the completion of the current transition. 
+
+## Helpers
+* Carousel now supports an infinite (wrap-around) mode
+* ReactiveGuide : A guideline that position itself automatically when a SharedValue changes
+* MotionEffect : inject Keyframes to referenced views moving in a given direction
+* MotionLabel - A View for animating single line text
 
 # New features in 2.1 Alpha 1
 * ViewTransition - Transitions on single views
