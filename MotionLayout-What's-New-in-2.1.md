@@ -17,7 +17,9 @@
 * Support for overshoot interpolators (anticipate, overshoot) 
 * Enhanced MotionHelper support
 * Add animated update of ConstraintSet to MotionLayout updateStateAnimate(id,cset,duration);
- 
+* Support for ViewTransition to be fired by Shared value Transition 
+* MotionLabel - A View for animating single line text
+* scheduleTransitonTo allow you to que a transition to run at the completion of the current transition. 
 
 # `<ViewTransition>`
 
@@ -265,3 +267,33 @@ Now you can do a simple animated update of a ConstraintSet.
 
 call updateStateAnimate(int stateId, ConstraintSet set, int duration) 
 to animate the change. 
+
+# Support for ViewTransition to be fired by Shared value Transition 
+
+# MotionLabel  
+  A View for animating single line text
+  It has several key features to support Animation:
+* PanX and PanY instead of gravity, Floating point where -1 is left 0=center +1 is right. This allows for animation of the position.
+* set the thickness and color of the outline of the text
+* set the color or a texture as the background of the text.
+* Effort was done to ensure smooth animation of textSize.
+
+Example MotionLable width texture background
+```xml
+    <androidx.constraintlayout.utils.widget.MotionLabel
+        ...
+        android:gravity="center"
+        app:textureHeight="20dp"
+        app:textureWidth="20dp"
+        app:textBackgroundPanX="1"
+        android:text="Hellow World"
+        android:textSize="80sp"
+        app:textBackground="@drawable/texture2"
+        app:textOutlineColor="#FAA"
+        app:textOutlineThickness="1dp"
+     />
+```
+# scheduleTransitonTo
+
+  Works just like TransitionTo but it adds your request to a Queue if you are mid transition.
+ 
