@@ -21,19 +21,24 @@
 * MotionLabel - A View for animating single line text
 
 # New features in 2.1 Alpha 1
+
+## MotionLayout
 * ViewTransition - Transitions on single views
 * noState ViewTransitions can be launched from KeyTrigger
-* Carousel helper - First Motion Helper (see [doc](https://github.com/androidx/constraintlayout/wiki/Carousel))
 * Include files - constraintSets can be in there own xml files
 * ConstraintOverride - Compact form of Constraint
 * Rotational OnSwipe - Swipe in a circular motion
-* ImageFilterView/Button image matrix features
 * KeyTrigger now support custom attributes
 * Dynamic pivot point setting
 * Custom wave shapes in keyCycle
 * Quantized motion - can break up smooth animation for special effect (watch ticking) 
 * KeyTrigger now support custom attributes
 * CustomAttributes support motion:customReference
+
+## Helpers
+* ImageFilterView/Button image matrix features
+* Carousel helper : new Motion Helper (see [doc](https://github.com/androidx/constraintlayout/wiki/Carousel))
+
 
 # `<ViewTransition>`
 
