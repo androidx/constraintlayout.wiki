@@ -17,7 +17,7 @@
 * Support for overshoot interpolators (anticipate, overshoot) 
 * Enhanced MotionHelper support
 * Add animated update of ConstraintSet to MotionLayout updateStateAnimate(id,cset,duration);
-* Support for ViewTransition to be fired by Shared value Transition 
+* Shared value based ViewTransition
 * MotionLabel - A View for animating single line text
 * scheduleTransitonTo allow you to que a transition to run at the completion of the current transition. 
 
@@ -268,8 +268,9 @@ Now you can do a simple animated update of a ConstraintSet.
 call updateStateAnimate(int stateId, ConstraintSet set, int duration) 
 to animate the change. 
 
-# Support for ViewTransition to be fired by Shared value Transition 
-
+#  Shared value based ViewTransition  
+  a ViewTransition can be configured to launch by a change to a  SharedValue.
+  SharedValue is a new singleton on constraintLayout which allows send named values across the system. 
 # MotionLabel  
   A View for animating single line text
   It has several key features to support Animation:
