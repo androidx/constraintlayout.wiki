@@ -6,6 +6,7 @@
 * supports negative margins for constraints
 * supports baseline to top and baseline to bottom constraints
 * supports baseline margin constraints
+* SharedValues allow to inject external values into ConstraintLayout
 
 ## MotionLayout
 * Support for overshoot interpolators (anticipate, overshoot) 
