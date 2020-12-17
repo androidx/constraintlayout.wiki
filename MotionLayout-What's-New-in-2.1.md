@@ -1,3 +1,11 @@
+# New features in 2.1 Alpha 2
+* Support for overshoot interpolators (anticipate, overshoot) 
+* Enhanced MotionHelper support
+* Add animated update of ConstraintSet to MotionLayout updateStateAnimate(id,cset,duration);
+* Shared value based ViewTransition
+* MotionLabel - A View for animating single line text
+* scheduleTransitonTo allow you to que a transition to run at the completion of the current transition. 
+
 # New features in 2.1 Alpha 1
 * ViewTransition - Transitions on single views
 * noState ViewTransitions can be launched from KeyTrigger
@@ -12,14 +20,6 @@
 * Quantized motion - can break up smooth animation for special effect (watch ticking) 
 * KeyTrigger now support custom attributes
 * CustomAttributes support motion:customReference
-
-# New features in 2.1 Alpha 2
-* Support for overshoot interpolators (anticipate, overshoot) 
-* Enhanced MotionHelper support
-* Add animated update of ConstraintSet to MotionLayout updateStateAnimate(id,cset,duration);
-* Shared value based ViewTransition
-* MotionLabel - A View for animating single line text
-* scheduleTransitonTo allow you to que a transition to run at the completion of the current transition. 
 
 # `<ViewTransition>`
 
