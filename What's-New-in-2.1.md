@@ -2,7 +2,7 @@
 
 ## ConstraintLayout
 * android:layout_width and android:layout_height are now optional, with wrap_content as default behavior
-* new layout_constraintWidth and layout_constraintHeight attributes for expressing dimension constraints
+* new layout_constraintWidth and layout_constraintHeight attributes for expressing [dimension constraints](https://github.com/androidx/constraintlayout/wiki/Dimension-Constraints)
 * supports negative margins for constraints
 * supports baseline to top and baseline to bottom constraints
 * supports baseline margin constraints
