@@ -1,5 +1,7 @@
 # New features in 2.1 Alpha 2
 
+![MotionLabel animation](https://1.bp.blogspot.com/-WSs_WvtmRfY/X9wOS0NhMmI/AAAAAAAANuc/DMmx9nzubl8r65KMjhQarl4-JyqcK7wbgCNcBGAsYHQ/w626-h293/video5.gif)
+
 ## ConstraintLayout
 * android:layout_width and android:layout_height are now optional, with wrap_content as default behavior
 * new layout_constraintWidth and layout_constraintHeight attributes for expressing [dimension constraints](https://github.com/androidx/constraintlayout/wiki/Dimension-Constraints)
