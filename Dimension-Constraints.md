@@ -14,7 +14,7 @@ The different possibilities are:
 - **wrap_content**
 - **match_constraint** (equivalent to 0dp with android:layout_width/height)
 - **wrap_content_constrained** (equivalent to wrap_content + constrainedWidth/Height=true with android:layout_width/height)
-- ratio=<ratio string>
+- ratio=w:h or float
 - weight=float
 - parent=float (percent of parent)
 
