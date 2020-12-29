@@ -299,7 +299,7 @@ to animate the change.
 * set the color or a texture as the background of the text.
 * Effort was done to ensure smooth animation of textSize.
 
-Example MotionLable width texture background
+Example MotionLabel width texture background
 ```xml
     <androidx.constraintlayout.utils.widget.MotionLabel
         ...
