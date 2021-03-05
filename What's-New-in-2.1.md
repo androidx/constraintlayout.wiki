@@ -1,3 +1,19 @@
+# New features in 2.1 Alpha 3
+## ConstraintLayout
+
+## MotionLayout
+* Programmatic support for inserting and removing onSwipe and onClick on Transitions
+* Experimental Support for Transitions through screen rotation
+* support duration argument to transitions 
+* Better support for customAttributes that are boolean or Refrences
+* Small bug fixes: 
+> Rotating swipe coordnates were wrong, 
+> ImageFilter* set/getImage APIs, 
+> KeyTriggers firing on short transitions
+
+## Helpers
+CircularFlow: Easily organize objects in a circular pattern
+
 # New features in 2.1 Alpha 2
 
 ## ConstraintLayout
