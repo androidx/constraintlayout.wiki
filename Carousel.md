@@ -1,7 +1,7 @@
 # Carousel
 
 <p align="center">
-[[images/carousel.gif|width=800px]]
+[[images/carrousel.gif|width=800px]]
 </p>
 
 
