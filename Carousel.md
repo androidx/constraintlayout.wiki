@@ -4,7 +4,7 @@ Carousel is a motion helper object to easily build carousels views.
 
 # Concept
 
-[[images/carousel-ex1.png]]
+[[images/carousel-ex1.png|width=400px]]
 
 Create a motion layout with 3 states (make sure to give them Ids)
 - **previous**
