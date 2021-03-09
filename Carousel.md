@@ -12,7 +12,7 @@ Let's imagine that we want to build a simple horizontal carousel view, with a ce
 Our basic layout will contains several views, representing our carousel items:
 
 <p align="center">
-[[images/carousel-ex2.png|width=600px]]
+[[images/carousel-ex2.png|width=620px]]
 </p>
 
 Create a motion layout with 3 states (make sure to give them Ids)
@@ -22,6 +22,10 @@ Create a motion layout with 3 states (make sure to give them Ids)
 
 
 If the **start** state corresponds to that base layout, the **previous** state should be done in such a way that the carousel items will be shifted by one -- meaning that if we have 3 views A, B, C in the start state, in the previous state B should be put where A was, C where B was, and A can be pushed away. In the **next** state, we do the opposite, with A being set where B was, B being set where C was, and C being pushed aside.
+
+<p align="center">
+[[images/carousel-ex3.png|width=800px]]
+</p>
 
 ## Transitions
 
