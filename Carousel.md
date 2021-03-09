@@ -5,7 +5,9 @@
 </p>
 
 
-Carousel is a motion helper object to easily build carousels views. It lets you create complex motion and dimension changes for your carousel, by taking advantage of MotionLayout.
+Carousel is a motion helper object to easily build custom "carousels" views -- showing a list of elements that a user can skim through. Compared to other solutions to implement such views, this helper lets you quickly create complex motion and dimension changes for your carousel, by taking advantage of MotionLayout.
+
+Carousel supports either lists with a start and end, as well as infinite wrap-around lists.  
 
 # Concept : how it works
 
@@ -80,3 +82,7 @@ Finally, we also need to set up a Carousel adapter in code:
 Depending on the current item "selected" in the Carousel, the views representing the items before or after may need to be hidden in order to correctly account for the Carousel start and end. The Carousel helper will handle this automatically for you, by default marking those views as View.INVISIBLE in those situations (so the overall layout doesn't change). An alternative mode is available to that the Carousel helper instead marks those views as View.GONE.
 
         app:carousel_emptyViewsBehavior="gone"
+
+## Examples
+
+Take a look at the [example projects](https://github.com/androidx/constraintlayout/tree/main/projects/CarouselExperiments) to see different ways you can use the Carousel helper.
