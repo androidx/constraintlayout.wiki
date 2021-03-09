@@ -52,8 +52,6 @@ With those three constraintsets in your motion scene file defined, we need to cr
         motion:constraintSetEnd="@+id/next"
         motion:duration="1000"
         android:id="@+id/forward">
-        <KeyFrameSet>
-        </KeyFrameSet>
         <OnSwipe
             motion:dragDirection="dragLeft"
             motion:touchAnchorSide="left" />
@@ -63,7 +61,6 @@ With those three constraintsets in your motion scene file defined, we need to cr
         motion:constraintSetStart="@+id/start"
         motion:constraintSetEnd="@+id/previous"
         android:id="@+id/backward">
-
         <OnSwipe
             motion:dragDirection="dragRight"
             motion:touchAnchorSide="right" />
