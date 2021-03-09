@@ -1,8 +1,8 @@
 # Carousel
 
-Carousel is a motion helper object to easily build carousels views.
+Carousel is a motion helper object to easily build carousels views. It lets you create complex motion and dimension changes for your carousel, by taking advantage of MotionLayout.
 
-# Concept
+# Concept : how it works
 
 Let's imagine that we want to build a simple horizontal carousel view, with a centered view enlarged:
 <p align="center">
@@ -21,11 +21,20 @@ Create a motion layout with 3 states (make sure to give them Ids)
 - **next**
 
 
-If the **start** state corresponds to that base layout, the **previous** state should be done in such a way that the carousel items will be shifted by one -- meaning that if we have 3 views A, B, C in the start state, in the previous state B should be put where A was, C where B was, and A can be pushed away. In the **next** state, we do the opposite, with A being set where B was, B being set where C was, and C being pushed aside.
+If the **start** state corresponds to that base layout, the **previous** state should be done in such a way that the carousel items will be shifted by one.
+
+For example let's imagine we have 5 views A, B, C, D, E in the start state, with B, C, D visible and A and E outside of the screen. We want to set up the **previous** state such that the positions of A, B, C, D now are where B, C, D, E were, such that the views are moving from left to right. In the **next** state, the opposite needs to happen, with B, C, D, E moving to where A, B, C, D were, such that the views are moving from right to left.
 
 <p align="center">
 [[images/carousel-ex3.png|width=800px]]
 </p>
+
+What is critical is that the views end up exactly where the original views started; the way the carousel give the illusion of an infinite collection of elements is by moving the *actual* views back to where they were, but reinitializing them with the new matching content. The following diagram shows this mechanism (pay attention to the "item #" values):
+
+<p align="center">
+[[images/carousel-ex4.png|width=900px]]
+</p>
+
 
 ## Transitions
 
