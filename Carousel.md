@@ -45,7 +45,30 @@ What is critical is that the views end up exactly where the original views start
 
 ## Transitions
 
-With those three constraintsets defined, we need to create two transitions -- forward and backward -- between the start and next, and start and previous. Typically here, for Carousel we would add an OnSwipe handler to trigger the transitions via a gesture.
+With those three constraintsets in your motion scene file defined, we need to create two transitions -- forward and backward -- between the start and next, and start and previous. Typically here, for Carousel we would add an OnSwipe handler to trigger the transitions via a gesture. For example:
+
+    <Transition
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@+id/next"
+        motion:duration="1000"
+        android:id="@+id/forward">
+        <KeyFrameSet>
+        </KeyFrameSet>
+        <OnSwipe
+            motion:dragDirection="dragLeft"
+            motion:touchAnchorSide="left" />
+    </Transition>
+
+    <Transition
+        motion:constraintSetStart="@+id/start"
+        motion:constraintSetEnd="@+id/previous"
+        android:id="@+id/backward">
+
+        <OnSwipe
+            motion:dragDirection="dragRight"
+            motion:touchAnchorSide="right" />
+
+    </Transition>
 
 ## Adding the Carousel
 
@@ -57,6 +80,30 @@ The Carousel helper also need a couple of attributes to be set up:
 - app:carousel_nextState : the constraintset id of the next state
 - app:carousel_backwardTransition : the transition id applied between start -> previous
 - app:carousel_forwardTransition : the transition id applied between start -> next
+
+For example, you'd have something like this in your layout XML file:
+
+    <androidx.constraintlayout.motion.widget.MotionLayout ... >
+
+        <ImageView  android:id="@+id/imageView0" .. />
+        <ImageView  android:id="@+id/imageView1" .. />
+        <ImageView  android:id="@+id/imageView2" .. />
+        <ImageView  android:id="@+id/imageView3" .. />
+        <ImageView  android:id="@+id/imageView4" .. />
+
+        <androidx.constraintlayout.helper.widget.Carousel
+            android:id="@+id/carousel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:carousel_forwardTransition="@+id/forward"
+            app:carousel_backwardTransition="@+id/backward"
+            app:carousel_previousState="@+id/previous"
+            app:carousel_nextState="@+id/next"
+            app:carousel_infinite="true"
+            app:carousel_firstView="@+id/imageView2"
+            app:constraint_referenced_ids="imageView0,imageView1,imageView2,imageView3,imageView4" />
+
+    </androidx.constraintlayout.motion.widget.MotionLayout>
 
 Finally, we also need to set up a Carousel adapter in code:
 
