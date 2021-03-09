@@ -1,6 +1,6 @@
 # Carousel
 
-Carousel is a motion helper object to easily build carousels views.
+Carousel is a motion helper object to easily build carousels views. It lets you create complex motion and dimension changes for your carousel, by taking advantage of MotionLayout.
 
 # Concept : how it works
 
