@@ -50,7 +50,7 @@ With those three constraintsets defined, we need to create two transitions -- fo
 Once this basic motion scene is created, we only need to add a Carousel helper to the layout and references those views (in the same order we implemented our previous/next animation).
 
 The Carousel helper also need a couple of attributes to be set up:
-- app:carousel_firstView : the view that will represent the first element of the carousel, in our example, B
+- app:carousel_firstView : the view that will represent the first element of the carousel, in our example, C
 - app:carousel_previousState : the constraintset id of the previous state
 - app:carousel_nextState : the constraintset id of the next state
 - app:carousel_backwardTransition : the transition id applied between start -> previous
