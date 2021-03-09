@@ -64,7 +64,6 @@ With those three constraintsets in your motion scene file defined, we need to cr
         <OnSwipe
             motion:dragDirection="dragRight"
             motion:touchAnchorSide="right" />
-
     </Transition>
 
 ## Adding the Carousel
