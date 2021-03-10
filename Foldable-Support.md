@@ -39,7 +39,9 @@ fireNewValue() takes an id representing the value as first parameter and the val
 
 ## Reactive Guide
 
-
+<p align="center">
+[[images/fold-2.png]]
+</p>
 
 One way to take advantage ot a Shared Value in a layout, without having to write any code, is to use the [**ReactiveGuide**](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/constraintlayout/src/main/java/androidx/constraintlayout/widget/ReactiveGuide.java) helper. This will position a horizontal or vertical guideline according to the linked Shared Value.
 
@@ -96,7 +98,9 @@ The first one will modify the current ConstraintSet, and animate the change auto
 
 Instead of updating the current MotionLayout state, another way to architect your UI to support Foldable is to create specific separate states (e.g. closed, fold, fully open).
 
-
+<p align="center">
+[[images/fold-1.png]]
+</p>
 
 You might still want to use in that case a ReactiveGuide to represent the fold, but you would have a lot more control (compared to the automated animation when updating the current ConstraintSet) on how each states would transition into another.
 
