@@ -16,6 +16,12 @@ In the context of Foldable devices, we can use this mechanism to inject the posi
 
 `ConstraintLayout.getSharedValues().fireNewValue(R.id.fold, fold)`
 
+In a custom helper, you can access the shared values by adding a listener for any changes:
+
+    SharedValues sharedValues = ConstraintLayout.getSharedValues();
+    sharedValues.addListener(mAttributeId, this);
+
+
 You can look at the the [Foldable example](https://github.com/androidx/constraintlayout/blob/main/projects/FoldableExperiments/app/src/main/java/com/example/experiments/MainActivity.kt) to see how we capture the position of the fold using the WindowManager library and inject it in ConstraintLayout.
 
     DeviceState.POSTURE_HALF_OPENED -> {
@@ -35,7 +41,7 @@ fireNewValue() takes an id representing the value as first parameter and the val
 
 
 
-One way to take advantage ot a Shared Value in a layout, without having to write any code, is to use the **ReactiveGuide** helper. This will position a horizontal or vertical guideline according to the linked Shared Value.
+One way to take advantage ot a Shared Value in a layout, without having to write any code, is to use the [**ReactiveGuide**](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/constraintlayout/src/main/java/androidx/constraintlayout/widget/ReactiveGuide.java) helper. This will position a horizontal or vertical guideline according to the linked Shared Value.
 
     <androidx.constraintlayout.widget.ReactiveGuide
         android:id="@+id/fold"
@@ -61,4 +67,9 @@ The first one will modify the current ConstraintSet, and animate the change auto
 
 
 
-We added several features in MotionLayout in 2.1 that helps morphing statehelping morphing state, which help a lot 
+We added several features in MotionLayout in 2.1 that helps morphing state -- something particularly useful for Foldable, as we typically have to handle animating between the different possible layouts.
+
+### ConstraintSet updates
+
+ 
+
