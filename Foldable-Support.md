@@ -49,6 +49,35 @@ One way to take advantage ot a Shared Value in a layout, without having to write
         android:orientation="horizontal" />
 It can then be used as a you would with a normal guideline.
 
+
+
+
+
+## MotionLayout with Foldable
+
+
+
+We added several features in MotionLayout in 2.1 that helps morphing state -- something particularly useful for Foldable, as we typically have to handle animating between the different possible layouts.
+
+
+
+There's two broad approach you can take to support Foldable:
+
+- update at runtime your current layout (ConstraintSet) to e.g. show/hide the fold
+- use explicit separate ConstraintSet for each of the foldable states you want to support (closed, fold present, fully open)
+
+
+
+### Animating ConstraintSet updates
+
+We added a new function `updateStateAnimate` in MotionLayout:
+
+​    `void updateStateAnimate(int stateId, ConstraintSet set, int duration)`
+
+ which will automatically animate the changes when updating a given ConstraintSet instead of doing an immediate update (which you can do with `updateState(stateId, constraintset)`).  This can let you update your UI on the fly, depending on changes like which foldable state you are in.
+
+
+
 ### ReactiveGuide inside a MotionLayout
 
 ReactiveGuide also supports two useful attributes when used inside a MotionLayout:
@@ -59,17 +88,19 @@ and
 
 ​        `app:reactiveGuide_applyToAllConstraintSets="true|false"`
 
-The first one will modify the current ConstraintSet, and animate the change automatically. The second one will apply the new value of the ReactiveGuide position to all ConstraintSets in the MotionLayout
+The first one will modify the current ConstraintSet, and animate the change automatically. The second one will apply the new value of the ReactiveGuide position to all ConstraintSets in the MotionLayout. A typical approach with foldable would be to use a ReactiveGuide representing the fold position, setting up your layout elements relative to the ReactiveGuide.
+
+### Using multiple ConstraintSets to represent foldable state
 
 
 
-## MotionLayout with Foldable
+Instead of updating the current MotionLayout state, another way to architect your UI to support Foldable is to create specific separate states (e.g. closed, fold, fully open).
 
 
 
-We added several features in MotionLayout in 2.1 that helps morphing state -- something particularly useful for Foldable, as we typically have to handle animating between the different possible layouts.
+You might still want to use in that case a ReactiveGuide to represent the fold, but you would have a lot more control (compared to the automated animation when updating the current ConstraintSet) on how each states would transition into another.
 
-### ConstraintSet updates
 
- 
+
+With this approach, in your DeviceState listener, you would simply drive the MotionLayout to transition in specific states (`MotionLayout.transitionTo(stateId)`)
 
