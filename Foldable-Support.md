@@ -2,8 +2,6 @@
 [[images/foldable.gif]]
 </p>
 
-# Foldable Support (2.1)
-
 In the 2.1 release, we added several features to help manage foldable devices.
 
 
