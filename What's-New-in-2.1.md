@@ -1,5 +1,11 @@
-# New features in 2.1 Alpha 3
+# New features in 2.1 beta 1
+
 ## ConstraintLayout
+* Reverted LayoutParams changes -- layout_width/layout_height are again mandatory...
+* Various bug fixes:
+> Flow issues (RTL, etc.)
+> optimizer (ratio)
+> Group visibility
 
 ## MotionLayout
 * Programmatic support for inserting and removing onSwipe and onClick on Transitions
@@ -12,7 +18,8 @@
 > KeyTriggers firing on short transitions
 
 ## Helpers
-CircularFlow: Easily organize objects in a circular pattern
+* CircularFlow: Easily organize objects in a circular pattern
+* Carousel: added method to animate to / jump to a specific item
 
 # New features in 2.1 Alpha 2
 
