@@ -1,6 +1,6 @@
 # MotionEffect
 
-This new motion helper in 2.1 let you automatically add keyframes to the views it references, depending on their overall movement direction.
+[MotionEffect](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/constraintlayout/src/main/java/androidx/constraintlayout/helper/widget/MotionEffect.java) is a new motion helper in 2.1 let you automatically add keyframes to the views it references, depending on their overall movement direction.
 
 To better understand where this is useful, take the following example:
 
@@ -35,7 +35,9 @@ You can look at [this example](https://github.com/androidx/constraintlayout/blob
     <TextView android:id="@+id/t7" ... />
     <TextView android:id="@+id/t8" ... />
     <TextView android:id="@+id/t9" ... />
-
+   
+    ...
+  
     <androidx.constraintlayout.helper.widget.MotionEffect
         android:id="@+id/fade"
         android:layout_width="wrap_content"
@@ -45,8 +47,23 @@ You can look at [this example](https://github.com/androidx/constraintlayout/blob
 </androidx.constraintlayout.motion.widget.MotionLayout>    
 ```
 
-By default the effect will apply a fade out / fade in, which you can control with
+### Controling which views get the effect
 
-            app:fadeMove_start="keyframe"
-            app:fadeMove_alpha="alpha"
-            app:fadeMove_end="keyframe"
+First, only the views referenced in the MotionEffect will possibly get the effect applied to them.
+
+Secondly, by default, we automatically compute the main direction of movement of those views (between North, South, East, West), and only the views that are moving **opposite** to that direction will get the effect applied to them.
+
+Using `motionEffect_move=auto|north|south|east|west` you can override this to specify which direction you want the effect to apply to.
+
+You can also make this apply strictly (or not) to elements doing this motion with `motionEffect_strict=true|false`.
+
+### Default effect
+
+By default the effect will apply a fade out / fade in; you can control the amount of alpha as well as the start/end of the effect with the following attributes:
+
+            app:motionEffect_start="keyframe"
+            app:motionEffect_end="keyframe"
+            app:motionEffect_alpha="alpha"
+### Custom effect
+
+You can also reference a View Transition to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`
