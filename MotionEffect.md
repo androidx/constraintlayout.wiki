@@ -63,7 +63,11 @@ By default the effect will apply a fade out / fade in; you can control the amoun
 
     app:motionEffect_start="keyframe"
     app:motionEffect_end="keyframe"       
-You can control the amount of alpha and translation in (x,y) to apply:
+<p align="center">
+  [[images/fade-menu2.gif|width=300px]]
+</p>
+
+You can control the amount of alpha and translation in (x,y) to apply (see  [this example](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutExperiments/app/src/main/res/layout/demo_110_menu.xml)):
 
 ```
 app:motionEffect_alpha="alpha"
@@ -73,4 +77,4 @@ app:motionEffect_translationX="dimension"
 
 ### Custom effect
 
-You can also reference a View Transition to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`
+You can also reference a View Transition to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
