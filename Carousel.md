@@ -1,5 +1,3 @@
-# Carousel
-
 <p align="center">
 [[images/carrousel.gif|width=800px]]
 </p>
