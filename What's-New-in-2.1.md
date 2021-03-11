@@ -39,7 +39,7 @@
 * scheduleTransitonTo allow you to que a transition to run at the completion of the current transition. 
 
 ## Helpers
-* Carousel now supports an infinite (wrap-around) mode
+* [[Carousel]] now supports an infinite (wrap-around) mode
 * ReactiveGuide : A guideline that position itself automatically when a SharedValue changes
 * [[MotionEffect]] : inject Keyframes to referenced views moving in a given direction
 * MotionLabel - A View for animating single line text
@@ -61,7 +61,7 @@
 
 ## Helpers
 * ImageFilterView/Button image matrix features
-* Carousel helper : new Motion Helper (see [doc](https://github.com/androidx/constraintlayout/wiki/Carousel))
+* [[Carousel]] helper : new Motion Helper (see [doc](https://github.com/androidx/constraintlayout/wiki/Carousel))
 
 
 # `<ViewTransition>`
