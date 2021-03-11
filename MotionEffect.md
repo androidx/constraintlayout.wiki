@@ -61,9 +61,16 @@ You can also make this apply strictly (or not) to elements doing this motion wit
 
 By default the effect will apply a fade out / fade in; you can control the amount of alpha as well as the start/end of the effect with the following attributes:
 
-            app:motionEffect_start="keyframe"
-            app:motionEffect_end="keyframe"
-            app:motionEffect_alpha="alpha"
+    app:motionEffect_start="keyframe"
+    app:motionEffect_end="keyframe"       
+You can control the amount of alpha and translation in (x,y) to apply:
+
+```
+app:motionEffect_alpha="alpha"
+app:motionEffect_translationX="dimension"
+app:motionEffect_translationX="dimension"
+```
+
 ### Custom effect
 
 You can also reference a View Transition to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`
