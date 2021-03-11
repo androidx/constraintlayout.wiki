@@ -5,7 +5,7 @@ This new motion helper in 2.1 let you automatically add keyframes to the views i
 To better understand where this is useful, take the following example:
 
 <p align="center">
-  [[images/fade-default.gif|width=600px]]
+  [[images/fade-default.gif|width=400px]]
 </p>
 
 The default transition between the two states do a linear interpolation -- the result is a confusing and not pleasant.
@@ -19,6 +19,6 @@ If we look at this example, we can identify elements that are moving west only (
 We can use MotionEffect to apply a fade effect to those elements, giving a much more pleasant result:
 
 <p align="center">
-  [[images/fade-helper.gif|width=600px]]
+  [[images/fade-helper.gif|width=400px]]
 </p>
 
