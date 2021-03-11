@@ -41,7 +41,7 @@
 ## Helpers
 * Carousel now supports an infinite (wrap-around) mode
 * ReactiveGuide : A guideline that position itself automatically when a SharedValue changes
-* MotionEffect : inject Keyframes to referenced views moving in a given direction
+* [[MotionEffect]] : inject Keyframes to referenced views moving in a given direction
 * MotionLabel - A View for animating single line text
 
 # New features in 2.1 Alpha 1
