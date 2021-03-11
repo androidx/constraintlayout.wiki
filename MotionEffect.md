@@ -75,4 +75,4 @@ app:motionEffect_translationX="dimension"
 
 ### Custom effect
 
-You can also reference a View Transition to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
+You can also reference a [[ViewTransition]] to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
