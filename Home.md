@@ -1,6 +1,6 @@
 Welcome to the constraintlayout wiki!
 
-# ConstraintLayout/Compose 1.0
+# ConstraintLayout-compose 1.0
 
 * DSL
 * JSON
