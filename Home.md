@@ -14,7 +14,7 @@ See [[What's New in 2.1]]
 * [[ViewTransition]]
 * [[MotionEffect]]
 * [[Foldable Support]]
-* [[Dimension-Constraints*]]
+* [[Dimension-Constraints]]
 
 # ConstraintLayout 2.0
 
