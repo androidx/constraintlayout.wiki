@@ -1,5 +1,3 @@
-# MotionEffect
-
 [MotionEffect](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/constraintlayout/src/main/java/androidx/constraintlayout/helper/widget/MotionEffect.java) is a new motion helper in 2.1 let you automatically add keyframes to the views it references, depending on their overall movement direction. It can simplifies a lot creating well crafted transitions.
 
 To better understand where this is useful, take the following example:
@@ -77,7 +75,7 @@ app:motionEffect_translationX="dimension"
 
 ### Custom effect
 
-You can also reference a [[ViewTransition]] to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
+You can also reference a [[ViewTransition]] to apply to the widgets instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
 
 For example, to get the following animation:
 
