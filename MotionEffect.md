@@ -77,4 +77,34 @@ app:motionEffect_translationX="dimension"
 
 ### Custom effect
 
-You can also reference a View Transition to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
+You can also reference a [[ViewTransition]] to apply instead of the default fade effect, simply by setting `motionEffect_viewTransition`, giving you unlimited control on the type of effect you want to apply.
+
+For example, to get the following animation:
+
+<p align="center">
+  [[images/fade-custom.gif|width=300px]]
+</p>
+
+You can create a new [[ViewTransition]] and reference it in your MotionEffect:
+
+    <androidx.constraintlayout.helper.widget.MotionEffect
+    ...
+    app:motionEffect_viewTransition="@+id/coolFade"
+    >/
+    
+    <ViewTransition android:id="@+id/coolFade">
+        <KeyFrameSet>
+            <KeyAttribute
+                motion:framePosition="20"
+                android:scaleX="0.1"
+                android:scaleY="0.1"
+                android:rotation="-90"
+                android:alpha="0" />
+            <KeyAttribute
+                motion:framePosition="80"
+                android:scaleX="0.1"
+                android:scaleY="0.1"
+                android:rotation="-90"
+                android:alpha="0" />
+        </KeyFrameSet>
+    </ViewTransition>
