@@ -5,7 +5,9 @@ Welcome to the constraintlayout wiki!
 * [[Carousel]]
 * [[ViewTransition]]
 * [[MotionEffect]]
+* [[Foldable Support]]
 
 # ConstraintLayout 2.0
 
 * MotionLayout
+* Flow
