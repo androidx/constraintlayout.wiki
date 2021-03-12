@@ -8,6 +8,8 @@ Welcome to the constraintlayout wiki!
 
 # ConstraintLayout 2.1
 
+See [[What's New in 2.1]]
+
 * [[Carousel]]
 * [[ViewTransition]]
 * [[MotionEffect]]
