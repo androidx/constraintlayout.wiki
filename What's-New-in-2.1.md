@@ -1,3 +1,9 @@
+# New upcoming features (Beta 2)
+
+* OnSwipe enhamencment including spring (stiffness, damping, mass etc) & never complete
+* jumpToState
+* ViewTransiton downUp mode where on touch Down it plays to 100 and on up reverses to 0
+
 # New features in 2.1 beta 1
 
 ## ConstraintLayout
