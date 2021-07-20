@@ -107,12 +107,72 @@ It also contains Keframes of type keyCycle and KeyPosition.
 
 # KeyFrames
 We currently only support 3 types of keyFrames.
-* KeyPosition -
-* KeyAttributes - Miniplate a view Transform [KeyAttributes Video](https://youtu.be/jUm_AkH_mAQ)
+All types of key frames will have the following:
+ 
+* target - id's of the key widgets that these key positions apply 
+* frames - The position on the frames of each of the keys 
+
+For people familiar with MotionLayout in 2.x this is a more compact expression. For each target, for each frame a keyFrame is generated.
+i.e. 
+```
+                target: ['a', 'b'],
+                frames: [0, 50, 100],
+                 // will generate 6 key frames
+```
+
+* KeyPosition - Manipulate the path of the view. [KeyPosition Video](https://youtu.be/3HQMCyAkWTE)
+* KeyAttributes - Miniplate a view Transform and custom attributes. [KeyAttributes Video](https://youtu.be/jUm_AkH_mAQ)
 * KeyCycle - Produce repeating patterns.[KeyCycle Video](https://youtu.be/qWmU6emSQ5k)
-KeyPosition
-KeyCycle
-KeyAttributes
+
 # KeyPositions
+ 
+* percentWidth
+* percentHeight
+* sizePercent
+* percentX
+* percentY
+
+
+
 # KeyAttributes
+
+* frame - The widgets to transform
+* target - the key frames
+* curveFit - interpolate between points using linear interpolation or a monotonic spline 
+* alpha - how transparent the widget should be.
+* rotationZ - post layout rotate the widget
+* rotationX - post layout rotate about a horizontal axis
+* rotationY - post layout rotate about a vertical axis
+* pivotX - post layout the point around which to rotate
+* pivotY - post layout the point around which to rotate
+* pathRotate - The angle with respect to the path of the widget to rotate
+* scaleX - post layout 
+* scaleY - post layout 
+* translationX - post layout move the widget to the right
+* translationY - post layout move widget down
+* translationZ - post layout move widget towards the viewer expanding its shadow
+
+(Not implemented yet pivotTarget, easing, progress )
+
 # KeyCycles
+
+* offset - the center of the wave 
+* phase  - the phase angle of the wave in this area
+* period - the number of waves to generate in this area
+* frame - The widgets to transform
+* target - the key frames
+* curveFit - interpolate between points using linear interpolation or a monotonic spline 
+* alpha - how transparent the widget should be.
+* rotationZ - post layout rotate the widget
+* rotationX - post layout rotate about a horizontal axis
+* rotationY - post layout rotate about a vertical axis
+* pivotX - post layout the point around which to rotate
+* pivotY - post layout the point around which to rotate
+* pathRotate - The angle with respect to the path of the widget to rotate
+* scaleX - post layout 
+* scaleY - post layout 
+* translationX - post layout move the widget to the right
+* translationY - post layout move widget down
+* translationZ - post layout move widget towards the viewer expanding its shadow
+
+(Not implemented yet pivotTarget, easing, progress ,waveShape )
