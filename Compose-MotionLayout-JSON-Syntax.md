@@ -8,7 +8,7 @@ The Functionality operates identically to the 2.1 MotionLayout equivalent.
 
 ```JSON5
 {
-  Debug:{}
+  Header:{}
   Design:{}
   Variables:{}
   ConstraintSets:{}
@@ -71,6 +71,53 @@ Example:
                     }
                   }
                 }
+```
+## Constraint
+Support the following key words
+* width
+* height
+* start
+* end
+* top
+* bottom
+* left
+* right
+* center
+* centerHorizontally
+* centerVertically
+* alpha
+* scaleX
+* scaleY
+* translationX
+* translationY
+* translationZ
+* pivotX
+* pivotY
+* rotationX
+* rotationY
+* rotationZ
+* visibility (= visible, invisible, gone) 
+* custom - custom properties
+### Custom Properties
+For compose custom properties must be extracted and set manually. 
+So for a typical custom property set:
+```JSON5
+custom: {
+    background: '#0000FF',
+    textColor: '#FFFFFF',
+    textSize: 12
+}
+```
+You would need to set them using the below logic.
+
+```js
+var properties = motionProperties("a")
+Text(text = "Hello", modifier = Modifier
+    .layoutId(properties.value.id())
+    .background(properties.value.color("background"))
+    ,color = properties.value.color("textColor")
+    ,fontSize = properties.value.fontSize("textSize")
+)
 ```
 
 # Transitions
