@@ -25,12 +25,24 @@ The Functionality operates identically to the 2.1 MotionLayout equivalent.
 }
  ```
 
-# Debug
-This allows you to export the current string for Realtime remote editing
+# Header
+This allows you to export the current string for Realtime remote editing via **Link**
+```JSON5
+ Header:{
+    exportAs: 'main screen'
+ }
+```
 
 # Design
 This allows you to create widgets (currently only text and button)
-
+```JSON5
+Design: {
+    toto: {
+    type: 'button',
+    text: 'plop'
+    }
+}
+```
 # Variables
 This allows you to define variables that can be used multiple times across the entire string
 
