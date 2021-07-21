@@ -69,6 +69,40 @@ For example if composables were created like this:
             }
 ```
 fromtag1 will be [id1,id2,...id36]
+# Generate
+Generate section can be used to generate a collection of Constraint objects when used with variables. 
+For example:
+```JSON5
+            {
+                Variables: {
+                  angle: { from: 0, step: 10 },
+                  rotation: { from: 'startRotation', step: 10 },
+                  distance: 100,
+                  mylist: { tag: 'box' }
+                },
+                Generate: {
+                  mylist: {
+                    width: 200,
+                    height: 40,
+                    circular: ['parent', 'angle', 'distance'],
+                    pivotX: 0.1,
+                    pivotY: 0.1,
+                    translationX: 225,
+                    rotationZ: 'rotation'
+                  }
+                }
+            }
+
+```
+This (above) will generate a collection constraints for each Composable created with the tag 'box'.
+The will have circular constraints (typically circular:[viewid, angle, distance]) but the angle will be different for each widget created.
+The first starting at 'startRotation' (which is undefined at this point) 
+When constructing the ConstraintSet overridVariables would have to contain startRotation: 
+```JS
+    var cs1 = ConstraintSet(baseConstraintSet, overrideVariables = "{ startRotation: 0 }")
+    var cs2 = ConstraintSet(baseConstraintSet, overrideVariables = "{ startRotation: 90 }")
+```
+Constructing the ConstraintSet without oveeridVariables will result in and exception
 
 # ConstraintSets
 The pattern is typically 
