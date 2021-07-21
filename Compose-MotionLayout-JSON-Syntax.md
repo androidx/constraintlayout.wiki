@@ -44,7 +44,31 @@ Design: {
 }
 ```
 # Variables
-This allows you to define variables that can be used multiple times across the entire string
+This allows you to define variables that can be used multiple times across the entire string.
+
+```JSON5
+Variables: {
+    simple1: 8
+    increment1 : { from: 90, step: 10 }
+    increment2 : { from: 1, to: 36, prefix: 'h' },
+    fromtag1: { tag: 'box' }
+  
+},
+```
+* simple1 can be used in many places and will be replaced by 8
+* increment1 value will change (increase by 10) each time it is used (especially useful in combination with Generate: )
+* increment2 will have the values h1 to h36  
+* fromtag1 will map to all ids of the views created with with a tag.
+
+For example if composables were created like this: 
+```JS
+  for (i in 1..36) {
+                Box(modifier = Modifier
+                    .layoutId("id$i", "box")
+                    .background(colors[i % colors.size]))
+            }
+```
+fromtag1 will be [id1,id2,...id36]
 
 # ConstraintSets
 The pattern is typically 
