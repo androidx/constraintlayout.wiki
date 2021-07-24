@@ -8,7 +8,7 @@ At the moment, this is only enabled for ConstraintLayout and MotionLayout in Com
 
 # Try it out
 
-The simplest way to try it out is to get the github repositor, open the [ComposeConstraintLayout](https://github.com/androidx/constraintlayout/tree/main/projects/ComposeConstraintLayout) project, and install the app on your phone or emulator.
+The simplest way to try it out is to get the github repository, open the [ComposeConstraintLayout](https://github.com/androidx/constraintlayout/tree/main/projects/ComposeConstraintLayout) project, and install the app on your phone or emulator.
  
 Alternatively, if you want to test it with your own app:
 
