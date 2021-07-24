@@ -25,7 +25,7 @@ Header: { exportAs: 'somename' }
 3. Copy the [LinkServer.kt](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/tools/src/main/java/androidx/constraintlayout/tools/LinkServer.kt) file in your app (or alternatively, compile the [constraintlayout-tools library](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/tools) and include it in your project). Make sure to add the Internet permission to your manifest:
 `<uses-permission android:name="android.permission.INTERNET" />`
 
-4. Install application onto your phone or emulator (This would be done using adb)
+4. Install the application onto your phone or emulator (This would be done using adb or studio)
 
 # Run the ConstraintLayoutLink application
 
