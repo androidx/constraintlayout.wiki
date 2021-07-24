@@ -85,11 +85,14 @@ For example, to get the following animation:
 
 You can create a new [[ViewTransition]] and reference it in your MotionEffect:
 
+in your layout xml:
+
     <androidx.constraintlayout.helper.widget.MotionEffect
     ...
-    app:motionEffect_viewTransition="@+id/coolFade"
-    >/
+    app:motionEffect_viewTransition="@+id/coolFade"/>
     
+in your motion scene:
+
     <ViewTransition android:id="@+id/coolFade">
         <KeyFrameSet>
             <KeyAttribute
