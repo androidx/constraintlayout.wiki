@@ -29,9 +29,10 @@ Header: { exportAs: 'somename' }
 
 # Run the ConstraintLayoutLink application
 
-5. Tunnel a port 9999 to your device using the command **`adb forward tcp:9999 tcp:9999`** (adb is part of Android sdk Android/Sdk/platform-tools)
-6. Run your app and your phone or emulator and the live inspector app on your desktop
-7. Download, compile and run the [Link Desktop App](https://github.com/androidx/constraintlayout/tree/main/desktop/ConstraintLayoutInspector) (open the project in IntelliJ) 
-8. Navigate to an activity containing your composable, and click on `Connect` to display a list of available layouts (the bold names show the latest layouts seen by the app)
-9. Enjoy!
+1. Have the android application running on your device or emulator
+2. Tunnel a port 9999 to your device using the command **`adb forward tcp:9999 tcp:9999`** (adb is part of Android sdk Android/Sdk/platform-tools)
+3. Run your app and your phone or emulator and the live inspector app on your desktop
+4. Download, compile and run the [Link Desktop App](https://github.com/androidx/constraintlayout/tree/main/desktop/ConstraintLayoutInspector) (open the project in IntelliJ) 
+5. Navigate to an activity containing your composable, and click on `Connect` to display a list of available layouts (the bold names show the latest layouts seen by the app)
+6. Enjoy!
  
