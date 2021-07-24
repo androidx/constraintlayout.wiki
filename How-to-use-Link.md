@@ -1,3 +1,7 @@
+<p align="center">
+[[images/constraintlayout-link.png]]
+</p>
+
 # Link: a ConstraintLayout live inspector
 
 This is a lightweight inspector utility that can connect to a running
