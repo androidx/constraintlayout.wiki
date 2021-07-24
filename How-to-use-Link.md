@@ -3,7 +3,7 @@
 This is a lightweight inspector utility that can connect to a running
 application, inspect and edit the current state of your layout.
 
-Note: It is a prototype, in active development!
+Note: It is a prototype, in active development --
 Please provide [feedback](https://github.com/androidx/constraintlayout/issues)!
 
 At the moment, this is only enabled for ConstraintLayout and MotionLayout in Compose.
