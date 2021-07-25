@@ -41,6 +41,32 @@ With ViewTransition you can change a single view within MotionLayout.
 
 The below examples and many more can be found in this [layout](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutVerification/app/src/main/res/layout/verification_204.xml) and [MotionScene](https://github.com/androidx/constraintlayout/blob/85991a3c517fca2f9d7c21ce642ad0a2214fad2e/projects/MotionLayoutVerification/app/src/main/res/xml/verification_scene_204.xml)
 
+#Running a View Transition
+There are 3 ways to run a viewTransiion 
+1. The view transition fires itself using motion:onStateTransition=".."
+2. KeyTrigger can launch a view transition (allowing objects to react to hitting a point during progress or collision)
+3. Launch programmatically 
+
+##Launching a View transition from code. 
+MotionLayout has a few API's for working with ViewTransition 
+```Java
+     // Execute a ViewTransition.
+     // Transition will execute if its conditions are met and it is enabled
+    public void viewTransition(int viewTransitionId, View... view) {  }
+
+    //Enable a ViewTransition ID.
+    public void enableViewTransition(int viewTransitionId, boolean enable) { }
+
+    // Is transition id enabled or disabled 
+    public boolean isViewTransitionEnabled(int viewTransitionId) { }
+  
+    // Apply the view transitions keyFrames to the MotionController.
+    // Note ConstraintOverride is not used
+    public boolean applyViewTransition(int viewTransitionId, MotionController motionController) { }
+
+```
+View Ttransitions allow you to separate the action from the animation.
+For example if you setVisiblity(invisibile) it will instantly be removed from the screen having a transition allows the motion designer the ability to animate the removal. 
 
 #Eample 1 Simple Popup
 
