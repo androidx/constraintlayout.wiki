@@ -38,3 +38,24 @@ With ViewTransition you can change a single view within MotionLayout.
 * **clearsTag**  on completion of a ViewTransition on a view it calls view.setTag(id, null)
 * **ifTagSet**  ViewTransition will not run if view.getTag(id) == null
 * **ifTagNotSet**  ViewTransition will not run if view.getTag(id) != null
+
+#Eamples
+
+```XML
+    <ViewTransition
+        android:id="@+id/pop"
+        motion:onStateTransition="actionDownUp"
+        motion:motionTarget="@+id/button1"
+        motion:viewTransitionMode="noState"
+        motion:duration="300">
+        <KeyFrameSet>
+            <KeyAttribute
+                motion:framePosition="100"
+                android:scaleX="1.5"
+                android:scaleY="1.5"
+                />
+        </KeyFrameSet>
+    </ViewTransition>
+
+```
+This scales the button up when pressed and collapses it when released. 
