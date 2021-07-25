@@ -39,7 +39,7 @@ With ViewTransition you can change a single view within MotionLayout.
 * **ifTagSet**  ViewTransition will not run if view.getTag(id) == null
 * **ifTagNotSet**  ViewTransition will not run if view.getTag(id) != null
 
-These and many more example can be found here:
+The below examples and many more can be found in this [layout](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutVerification/app/src/main/res/layout/verification_204.xml)and [MotionScene](https://github.com/androidx/constraintlayout/blob/85991a3c517fca2f9d7c21ce642ad0a2214fad2e/projects/MotionLayoutVerification/app/src/main/res/xml/verification_scene_204.xml)
 
 
 #Eample 1 Simple Popup
