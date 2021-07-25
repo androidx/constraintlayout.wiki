@@ -39,7 +39,7 @@ With ViewTransition you can change a single view within MotionLayout.
 * **ifTagSet**  ViewTransition will not run if view.getTag(id) == null
 * **ifTagNotSet**  ViewTransition will not run if view.getTag(id) != null
 
-#Eamples
+#Eample Simple Popup
 
 ```XML
     <ViewTransition
@@ -59,5 +59,61 @@ With ViewTransition you can change a single view within MotionLayout.
 
 ```
 This scales the button up when pressed and collapses it when released. 
-![Animated button](image/vt_upDown.gif)
-![ujiui](file:///Z:/work/vt_upDown.gif)
+ 
+![vt_upDown](https://user-images.githubusercontent.com/15019413/126887330-61c2fd78-0c4a-4d07-bd60-2ae93ba3bc5a.gif)
+
+#Example 2 Fancy Pop Button
+```JSON5
+    <ViewTransition
+        android:id="@+id/bigPop2"
+        motion:onStateTransition="actionDownUp"
+        motion:motionTarget="@+id/button15"
+        motion:viewTransitionMode="noState"
+        motion:duration="3000"
+        motion:upDuration="300"
+        >
+
+        <KeyFrameSet>
+
+            <KeyAttribute
+                motion:framePosition="100"
+                android:scaleX="3"
+                android:scaleY="3"
+                />
+            <KeyTimeCycle
+                motion:framePosition="0"
+                motion:wavePeriod="4"
+                android:rotation ="0"
+                />
+            <KeyTimeCycle
+                motion:framePosition="80"
+                motion:wavePeriod="4"
+                android:rotation ="0"
+                />
+            <KeyTimeCycle
+                motion:framePosition="99"
+                motion:wavePeriod="4"
+                android:rotation ="20"
+                />
+
+        </KeyFrameSet>
+    </ViewTransition>
+```
+More elaborate popup with shake button if you long press 
+![vt_shake](https://user-images.githubusercontent.com/15019413/126887406-0dab6878-6ea9-458b-8392-364e9b73b910.gif)
+
+#Example 3 Removes the button for the current state
+
+```JSON5
+    <ViewTransition
+        android:id="@+id/gone"
+        motion:onStateTransition="actionUp"
+        motion:motionTarget="@+id/button3"
+        motion:viewTransitionMode="currentState"
+        motion:duration="300">
+        <ConstraintOverride android:visibility="gone"/>
+    </ViewTransition>
+```
+
+
+![Button Going away](https://user-images.githubusercontent.com/15019413/126887435-06aebbd5-df03-43ed-b503-59421c828bf9.mp4)
