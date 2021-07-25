@@ -59,3 +59,4 @@ With ViewTransition you can change a single view within MotionLayout.
 
 ```
 This scales the button up when pressed and collapses it when released. 
+![Animated button](image/vt_upDown.gif)
