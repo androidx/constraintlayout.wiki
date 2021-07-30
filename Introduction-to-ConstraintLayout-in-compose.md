@@ -119,7 +119,7 @@ public fun ScreenExample3() {
 * start.linkTo(_h_anchor_, _margin_)
 * end.linkTo(_h_anchor_, _margin_)
 
-## convince
+## miscellaneous
 * centerVerticallyTo(_widget_id_)
 * centerHorizontallyTo(_widget_id_)
 * centerAround(_v_anchor_)
