@@ -1,5 +1,12 @@
-ViewTransition is a new tag that enables single view animations within MotionLayout.
-With ViewTransition you can change a single view within MotionLayout. 
+ViewTransition is a new tag that let you specify single view animations within MotionLayout.
+This allows you to handle complex animation and interactions without having to define all the possible combinations as ConstraintSets.
+
+For example, imagine that you have a 3x3 keypad, and you want to animate each individual button of the keypad when they are clicked upon.
+Before ViewTransition, you would need to create 10 separate ConstraintSets (one for all buttons at rest, and one for each button animating), also repeating a similar animation 9 times. And of course, that's in the case where you would be happy with only having one button animating at a time; if you wanted more complex animation patterns (say, two or more buttons could be animating simultaneously), the number of combinations would quickly explode.
+
+Instead, using ViewTransition you can define a single generic animation for how you would want the button to animate (say, it tilts), and then run it on a specific view, essentially letting you apply this animation on top of the existing state.
+
+It also can be a great way of reusing specific animations (see [[MotionEffect]] on how you can take advantage of ViewTransition with it).
 
 # The attributes
 ```xml
@@ -41,13 +48,13 @@ With ViewTransition you can change a single view within MotionLayout.
 
 The below examples and many more can be found in this [layout](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutVerification/app/src/main/res/layout/verification_204.xml) and [MotionScene](https://github.com/androidx/constraintlayout/blob/85991a3c517fca2f9d7c21ce642ad0a2214fad2e/projects/MotionLayoutVerification/app/src/main/res/xml/verification_scene_204.xml)
 
-#Running a View Transition
-There are 3 ways to run a viewTransiion 
+# Running a View Transition
+There are 3 ways to run a viewTransition 
 1. The view transition fires itself using motion:onStateTransition=".."
 2. KeyTrigger can launch a view transition (allowing objects to react to hitting a point during progress or collision)
 3. Launch programmatically 
 
-##Launching a View transition from code. 
+## Launching a View transition from code. 
 MotionLayout has a few API's for working with ViewTransition 
 ```Java
      // Execute a ViewTransition.
@@ -65,10 +72,10 @@ MotionLayout has a few API's for working with ViewTransition
     public boolean applyViewTransition(int viewTransitionId, MotionController motionController) { }
 
 ```
-View Ttransitions allow you to separate the action from the animation.
-For example if you setVisiblity(invisibile) it will instantly be removed from the screen having a transition allows the motion designer the ability to animate the removal. 
+View Transitions allow you to separate the action from the animation.
+For example if you setVisibility(invisible) it will instantly be removed from the screen having a transition allows the motion designer the ability to animate the removal. 
 
-#Eample 1 Simple Popup
+# Example 1 Simple Popup
 
 ```XML
     <ViewTransition
@@ -91,7 +98,7 @@ This scales the button up when pressed and collapses it when released.
  
 ![vt_upDown](https://user-images.githubusercontent.com/15019413/126887330-61c2fd78-0c4a-4d07-bd60-2ae93ba3bc5a.gif)
 
-#Example 2 Fancy Pop Button
+# Example 2 Fancy Pop Button
 ```JSON5
     <ViewTransition
         android:id="@+id/bigPop2"
@@ -128,10 +135,12 @@ This scales the button up when pressed and collapses it when released.
         </KeyFrameSet>
     </ViewTransition>
 ```
+
 More elaborate popup with shake button if you long press 
+
 ![vt_shake](https://user-images.githubusercontent.com/15019413/126887406-0dab6878-6ea9-458b-8392-364e9b73b910.gif)
 
-#Example 3 Removes the button for the current state
+# Example 3 Removes the button for the current state
 
 ```JSON5
     <ViewTransition
