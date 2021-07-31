@@ -22,7 +22,7 @@ We can use MotionEffect to apply a fade effect to those elements, giving a much 
 
 You can look at [this example](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutExperiments/app/src/main/res/layout/demo_100_keypad.xml) to see it in action:
 
-```
+```xml
 <androidx.constraintlayout.motion.widget.MotionLayout ... >
     <TextView android:id="@+id/t1" ... />
     <TextView android:id="@+id/t2" ... />
@@ -59,15 +59,18 @@ You can also make this apply strictly (or not) to elements doing this motion wit
 
 By default the effect will apply a fade out / fade in; you can control the amount of alpha as well as the start/end of the effect with the following attributes:
 
+```xml
     app:motionEffect_start="keyframe"
-    app:motionEffect_end="keyframe"       
+    app:motionEffect_end="keyframe"
+```
+       
 <p align="center">
   [[images/fade-menu2.gif|width=300px]]
 </p>
 
 You can control the amount of alpha and translation in (x,y) to apply (see  [this example](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutExperiments/app/src/main/res/layout/demo_110_menu.xml)):
 
-```
+```xml
 app:motionEffect_alpha="alpha"
 app:motionEffect_translationX="dimension"
 app:motionEffect_translationX="dimension"
@@ -86,13 +89,14 @@ For example, to get the following animation:
 You can create a new [[ViewTransition]] and reference it in your MotionEffect:
 
 in your layout xml:
-
+```xml
     <androidx.constraintlayout.helper.widget.MotionEffect
     ...
     app:motionEffect_viewTransition="@+id/coolFade"/>
+```
     
 in your motion scene:
-
+```xml
     <ViewTransition android:id="@+id/coolFade">
         <KeyFrameSet>
             <KeyAttribute
@@ -109,3 +113,4 @@ in your motion scene:
                 android:alpha="0" />
         </KeyFrameSet>
     </ViewTransition>
+```
