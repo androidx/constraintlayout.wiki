@@ -9,10 +9,10 @@ ConstraintSets have the from
             top: { },
             bottom: { },
             baseline: {...}
-            *start: {....},
-            *end: {...},
-            left: {...}
-            right: {...},
+            start: {....},
+            end: {...},
+            *left: {...}
+            *right: {...},
             circular: {...},
             centerHorizontally: {...},
             centerVertically: {...},
@@ -38,7 +38,7 @@ ConstraintSets have the from
 
     }
 ```
-* not implemented yet
+\* not implemented yet
 
 **ConstraintSets** section holds 1 or more ConstraintSets each labeled with a name.
 Each constraintset contains 1 or Constraint objects labeled with the id of the Composable.
