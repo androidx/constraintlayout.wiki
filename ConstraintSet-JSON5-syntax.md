@@ -46,7 +46,7 @@ Each constraintset contains 1 or Constraint objects labeled with the id of the C
 # width/height
 
 * 'wrap' - wrap content
-* 'perferWrap' - wrap content if meeting constraints
+* 'preferWrap' - wrap content if meeting constraints
 * 'spread' - fill the space define by the constraints
 * 'parent' - size of parents
 * percent (e.g. '25%') - percentage of the parents size
