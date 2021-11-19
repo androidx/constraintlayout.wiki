@@ -14,7 +14,7 @@ are all combined in width:
 |         XML                          |        JSON            |          DSL             |
 |------------------------------------- |------------------------|--------------------------|
 |android:orientation                   |       1*               |                          |
-|android:id                            |       2*               |                          |
+|android:id                            |       2*               |     createRefFor(...)    |
 |android:visibility                    |     visibility         |                          |
 |visibilityMode                        |       N/A              |                          |
 |android:alpha                         |       alpha            |                          |
@@ -31,73 +31,73 @@ are all combined in width:
 |android:translationX                  |     translationX       |                          |
 |android:translationY                  |     translationY       |                          |
 |android:translationZ                  |     translationZ       |                          |
-|android:layout_width                  |       width            |                          |
-|android:layout_height                 |      height            |                          |
-|layout_constraintWidth                |      width             |                          |
-|layout_constraintHeight               |      height            |                          |
-|android:layout_marginStart            |      start             |                          |
-|android:layout_marginBottom           |      bottom            |                          |
-|android:layout_marginTop              |      top               |                          |
-|android:layout_marginEnd              |      end               |                          |
-|android:layout_marginLeft             |      left              |                          |
-|android:layout_marginRight            |      right             |                          |
-|layout_constraintCircle               |      center            |                          |
-|layout_constraintCircleRadius         |      center            |                          |
-|layout_constraintCircleAngle          |      center            |                          |
-|layout_constraintGuide_begin          | h/vGuideline           |                          |
-|layout_constraintGuide_end            | h/vGuideline           |                          |
-|layout_constraintRight_toLeftOf       |       right            |                          |
-|layout_constraintGuide_percent        | h/vGuideline           |                          |
-|layout_constraintLeft_toLeftOf        |      left              |                          |
-|layout_constraintLeft_toRightOf       |      left              |                          |
-|layout_constraintRight_toRightOf      |      left              |                          |
-|layout_constraintTop_toTopOf          |      top               |                          |
-|layout_constraintTop_toBottomOf       |      top               |                          |
-|layout_constraintBottom_toTopOf       |      bottom            |                          |
-|layout_constraintBottom_toBottomOf    |      bottom            |                          |
-|layout_constraintBaseline_toBaselineOf|     baseline           |                          |
-|layout_constraintBaseline_toTopOf     |    baseline            |                          |
-|layout_constraintBaseline_toBottomOf  |    baseline            |                          |
-|layout_constraintStart_toEndOf        |     start              |                          |
-|layout_constraintStart_toStartOf      |    start               |                          |
-|layout_constraintEnd_toStartOf        |      end               |                          |
-|layout_constraintEnd_toEndOf          |      end               |                          |
-|layout_goneMarginLeft                 |     left               |                          |
-|layout_goneMarginTop                  |      top               |                          |
-|layout_goneMarginRight                |      right             |                          |
-|layout_goneMarginBottom               |      bottom            |                          |
-|layout_goneMarginStart                |     start              |                          |
-|layout_goneMarginEnd                  |     end                |                          |
-|layout_goneMarginBaseline             |    baseline            |                          |
-|layout_marginBaseline                 |     baseline           |                          |
-|layout_constrainedWidth               |     width              |                          |
-|layout_constrainedHeight              |      height            |                          |
-|layout_constraintHorizontal_bias      |      hBias             |                          |
-|layout_constraintVertical_bias        |      vBias             |                          |
-|layout_constraintWidth_default        |      width             |                          |
-|layout_constraintHeight_default       |      height            |                          |
-|layout_constraintWidth_min            |      width             |                          |
-|layout_constraintWidth_max            |      width             |                          |
-|layout_constraintWidth_percent        |      width             |                          |
-|layout_constraintHeight_min           |      height            |                          |
-|layout_constraintHeight_max           |      height            |                          |
-|layout_constraintHeight_percent       |      height            |                          |
-|layout_constraintDimensionRatio       |   height/width         |                          |
+|android:layout_width                  |       width            |    height =              |
+|android:layout_height                 |      height            |    height =              |
+|layout_constraintWidth                |      width             |    width =               |
+|layout_constraintHeight               |      height            |    height =              |
+|android:layout_marginStart            |      start             |   start.linkTo()         |
+|android:layout_marginBottom           |      bottom            |   bottom.linkTo()        |
+|android:layout_marginTop              |      top               |   top.linkTo()           |
+|android:layout_marginEnd              |      end               |   end.linkTo()           |
+|android:layout_marginLeft             |      left              |   left.linkTo()          |
+|android:layout_marginRight            |      right             |   right.linkTo()         |
+|layout_constraintCircle               |      circular          |   circular()             |
+|layout_constraintCircleRadius         |      circular          |   circular()             |
+|layout_constraintCircleAngle          |      circular          |   circular()             |
+|layout_constraintGuide_begin          | h/vGuideline           | createGuidelineFromStart |
+|layout_constraintGuide_end            | h/vGuideline           | createGuidelineFromStart |
+|layout_constraintRight_toLeftOf       |       right            | right.linkTo()           |
+|layout_constraintGuide_percent        | h/vGuideline           | createGuidelineFromStart |
+|layout_constraintLeft_toLeftOf        |      left              |  left.linkTo()           |
+|layout_constraintLeft_toRightOf       |      left              |  left.linkTo()           |
+|layout_constraintRight_toRightOf      |      left              |  right.linkTo()          |
+|layout_constraintTop_toTopOf          |      top               |   top.linkTo()           |
+|layout_constraintTop_toBottomOf       |      top               |   top.linkTo()           |
+|layout_constraintBottom_toTopOf       |      bottom            |   bottom.linkTo()        |
+|layout_constraintBottom_toBottomOf    |      bottom            |   bottom.linkTo()        |
+|layout_constraintBaseline_toBaselineOf|     baseline           |   baseline.linkTo()      |
+|layout_constraintBaseline_toTopOf     |    baseline            |   baseline.linkTo()      |
+|layout_constraintBaseline_toBottomOf  |    baseline            |    baseline.linkTo()      |
+|layout_constraintStart_toEndOf        |     start              |   start.linkTo()         |
+|layout_constraintStart_toStartOf      |     start              |   start.linkTo()         |
+|layout_constraintEnd_toStartOf        |      end               |   end.linkTo()           |
+|layout_constraintEnd_toEndOf          |      end               |   end.linkTo()           |
+|layout_goneMarginLeft                 |     left               |   left.linkTo()*         |
+|layout_goneMarginTop                  |      top               |    top.linkTo()*         |
+|layout_goneMarginRight                |      right             |    right.linkTo()*       |
+|layout_goneMarginBottom               |      bottom            |    bottom.linkTo()*      |
+|layout_goneMarginStart                |     start              |    start.linkTo()*       |
+|layout_goneMarginEnd                  |     end                |    end.linkTo()*         |
+|layout_goneMarginBaseline             |    baseline            |    baseline.linkTo()*    |
+|layout_marginBaseline                 |     baseline           |    baseline.linkTo()*    |
+|layout_constrainedWidth               |     width              |    width =               |
+|layout_constrainedHeight              |      height            |    height =              |
+|layout_constraintHorizontal_bias      |      hBias             |    linkTo()              |
+|layout_constraintVertical_bias        |      vBias             |    linkTo()              |
+|layout_constraintWidth_default        |      width             |    width =               |
+|layout_constraintHeight_default       |      height            |    height =              |
+|layout_constraintWidth_min            |      width             |    width =               |
+|layout_constraintWidth_max            |      width             |    width =               |
+|layout_constraintWidth_percent        |      width             |    width =               |
+|layout_constraintHeight_min           |      height            |    height =              |
+|layout_constraintHeight_max           |      height            |    height =              |
+|layout_constraintHeight_percent       |      height            |    height =              |
+|layout_constraintDimensionRatio       |   height/width         |    ????                  |
 |layout_constraintHorizontal_weight    |      ???               |                          |
 |layout_constraintVertical_weight      |      ???               |                          |
-|layout_constraintHorizontal_chainStyle|      hChain            |                          |
-|layout_constraintVertical_chainStyle  |      vChain            |                          |
+|layout_constraintHorizontal_chainStyle|      hChain            | createHorizontalChain()  |
+|layout_constraintVertical_chainStyle  |      vChain            |  createVerticalChain()   |
 |layout_wrapBehaviorInParent           |     ???                |                          |
-|barrierDirection                      |    v/hBarrier*         |                          |
-|barrierMargin                         |    v/hBarrier*         |                          |
+|barrierDirection                      |    v/hBarrier*         |   createStartBarrier     |
+|barrierMargin                         |    v/hBarrier*         |   createStartBarrier     |
 |constraint_referenced_ids             |  (used in all helpers) |                          |
 |constraint_referenced_tags            |                        |                          |
 |android:maxHeight                     |        ??????          |                          |
 |android:maxWidth                      |        ??????          |                          |
 |android:minHeight                     |        ??????          |                          |
 |android:minWidth                      |        ??????          |                          |
-|barrierAllowsGoneWidgets              |    v/hBarrier*         |                          |
-|chainUseRtl                           |   Not implemented      |                          |
+|barrierAllowsGoneWidgets              |    v/hBarrier*         |   createStartBarrier*    |
+|chainUseRtl                           |   Not implemented      |  createHorizontalChain() |
 |animateRelativeTo                     |   MotionLayout*        |                          |
 |animateCircleAngleTo                  |   MotionLayout*        |                          |
 |transitionEasing                      |   MotionLayout*        |                          |
