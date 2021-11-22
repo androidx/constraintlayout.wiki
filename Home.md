@@ -3,7 +3,7 @@ Welcome to the constraintlayout wiki!
 # ConstraintLayout-compose 1.0
 
 * DSL
-* JSON
+* [JSON](ConstraintSet-JSON5-syntax)
 * MotionLayout light
 
 # ConstraintLayout 2.1
