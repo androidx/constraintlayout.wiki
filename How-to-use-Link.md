@@ -31,7 +31,14 @@ Header: { exportAs: 'somename' }
 
 4. Install the application onto your phone or emulator (This would be done using adb or studio)
 
-# Run the ConstraintLayoutLink application
+# Getting Link application
+This is available in [source code](https://github.com/androidx/constraintlayout/tree/main/desktop/ConstraintLayoutInspector) 
+
+You can get a runnable jar file [Link.jar](https://github.com/androidx/constraintlayout/raw/main/desktop/ConstraintLayoutInspector/Link.jar)
+
+The jar can  be run with `java -jar Link.jar`
+
+# Run the ConstraintLayoutLink application 
 
 1. Have the android application running on your device or emulator
 2. Tunnel a port 9999 to your device using the command **`adb forward tcp:9999 tcp:9999`** (adb is part of Android sdk Android/Sdk/platform-tools)
