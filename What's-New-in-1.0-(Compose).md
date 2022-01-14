@@ -4,7 +4,11 @@ Constraints can be created either via a Kotlin DSL (in modifiers or as a separat
 
 Various examples can be found in [this project](https://github.com/androidx/constraintlayout/tree/main/projects/ComposeConstraintLayout)
 
-- see the syntax for ConstraintLayout+JSON [here](https://github.com/androidx/constraintlayout/wiki/JSON)
-- see the syntax for MotionLayout+JSON [here](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax)
+- See the syntax for ConstraintLayout+JSON [here](https://github.com/androidx/constraintlayout/wiki/JSON)
+- See the syntax for MotionLayout+JSON [here](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax)
 - MotionLayout is **Experimental**
 
+# New in Compose 1.0.0
+First stable release of the Compose version of the library.
+
+MotionLayout API is now experimental and requires opt-in. See [here](https://kotlinlang.org/docs/opt-in-requirements.html) to learn how to opt-in.
