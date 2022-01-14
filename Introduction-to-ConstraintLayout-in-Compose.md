@@ -70,6 +70,24 @@ public fun ScreenExample2() {
 }
 ```
 
+## Vertical Anchors  (v_anchor)
+
+* top.linkTo(_v_anchor_, _margin_)
+* bottom.linkTo(_v_anchor_, _margin_)
+* baseline.linkTo(_v_anchor_, _margin_)
+
+## Horizontal Anchors (h_anchor)
+
+* start.linkTo(_h_anchor_, _margin_)
+* end.linkTo(_h_anchor_, _margin_)
+
+## Miscellaneous
+* centerVerticallyTo(_widget_id_)
+* centerHorizontallyTo(_widget_id_)
+* centerAround(_v_anchor_)
+* circular(_widget_id_ , _angle_ , _distance_ )
+* linkTo(_v_anchor_, _v_anchor_, margin_top , margin_end, bias)
+* linkTo(_h_anchor_, _h_anchor_, margin_start , margin_end, bias)
 
 # JSON ConstraintSet
 
@@ -107,23 +125,4 @@ public fun ScreenExample3() {
     }
 }
 ```
-
-## Vertical Anchors  (v_anchor)
-
-* top.linkTo(_v_anchor_, _margin_)
-* bottom.linkTo(_v_anchor_, _margin_)
-* baseline.linkTo(_v_anchor_, _margin_)
-
-## Horizontal Anchors (h_anchor)
-
-* start.linkTo(_h_anchor_, _margin_)
-* end.linkTo(_h_anchor_, _margin_)
-
-## Miscellaneous
-* centerVerticallyTo(_widget_id_)
-* centerHorizontallyTo(_widget_id_)
-* centerAround(_v_anchor_)
-* circular(_widget_id_ , _angle_ , _distance_ )
-* linkTo(_v_anchor_, _v_anchor_, margin_top , margin_end, bias)
-* linkTo(_h_anchor_, _h_anchor_, margin_start , margin_end, bias)
 
