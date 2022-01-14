@@ -1,3 +1,7 @@
+# New features in 2.1.3
+* add guidelineUseRtl
+* add json dump getSceneString() to ConstraintLayout
+
 # New features in 2.1 beta 2
 
 * OnSwipe enhancement including spring (stiffness, damping, mass etc) & never complete
