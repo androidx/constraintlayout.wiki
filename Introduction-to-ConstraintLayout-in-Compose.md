@@ -1,9 +1,9 @@
-There are 3 ways to create constraints in ConstraintLayout
-* imbedded in modifiers
-* as a constraintSet
-* as a json constraintSet
+There are 3 ways to create constraints in ConstraintLayout:
+* Imbedded in Modifier
+* ConstraintSet Composable
+* JSON ConstraintSet
 
-# imbedded in modifiers
+# Imbedded in Modifier
 
 ```kotlin
 @Preview
@@ -34,7 +34,7 @@ public fun ScreenExample() {
     }
 }
 ```
-# constraintSet 
+# ConstraintSet 
 ```kotlin
 @Preview
 @Composable
@@ -71,10 +71,10 @@ public fun ScreenExample2() {
 ```
 
 
-# json constraintSet
+# JSON ConstraintSet
 
 ```kotlin
- @Preview(group = "new")
+@Preview(group = "new")
 @Composable
 public fun ScreenExample3() {
     ConstraintLayout(
@@ -108,18 +108,18 @@ public fun ScreenExample3() {
 }
 ```
 
-## vertical Anchors  (v_anchor)
+## Vertical Anchors  (v_anchor)
 
 * top.linkTo(_v_anchor_, _margin_)
 * bottom.linkTo(_v_anchor_, _margin_)
 * baseline.linkTo(_v_anchor_, _margin_)
 
-## horizontal Anchors (h_anchor)
+## Horizontal Anchors (h_anchor)
 
 * start.linkTo(_h_anchor_, _margin_)
 * end.linkTo(_h_anchor_, _margin_)
 
-## miscellaneous
+## Miscellaneous
 * centerVerticallyTo(_widget_id_)
 * centerHorizontallyTo(_widget_id_)
 * centerAround(_v_anchor_)
