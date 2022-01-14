@@ -6,4 +6,5 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 
 - see the syntax for ConstraintLayout+JSON [here](https://github.com/androidx/constraintlayout/wiki/JSON)
 - see the syntax for MotionLayout+JSON [here](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax)
+- MotionLayout is **Experimental**
 
