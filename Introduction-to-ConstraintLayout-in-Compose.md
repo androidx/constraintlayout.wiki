@@ -3,6 +3,9 @@ There are 3 ways to create constraints in ConstraintLayout:
 * ConstraintSet Composable
 * JSON ConstraintSet
 
+[More on the Modifier & ConstraintSet Syntax.](Compose-ConstraintLayout-DSL-Syntax)
+
+[More on the JSON ConstraintSet Syntax.](ConstraintSet-JSON5-Syntax)
 # Imbedded in Modifier
 
 ```kotlin
