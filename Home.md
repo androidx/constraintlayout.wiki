@@ -4,9 +4,10 @@ Welcome to the constraintlayout wiki!
 
 See [[What's New in 1.0 (Compose)]]
 
-* DSL
-* [JSON](ConstraintSet-JSON5-syntax)
-* MotionLayout light
+* [Introduction](Introduction-to-ConstraintLayout-in-Compose)
+* [DSL Syntax](Compose-ConstraintLayout-DSL-Syntax)
+* [JSON Syntax](ConstraintSet-JSON5-syntax)
+* [MotionLayout](Compose-MotionLayout-JSON-Syntax)
 
 # ConstraintLayout 2.1
 
