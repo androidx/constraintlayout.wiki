@@ -11,4 +11,4 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 # New in Compose 1.0.0
 First stable release of the Compose version of the library.
 
-MotionLayout API is now experimental and requires opt-in. See [here](https://kotlinlang.org/docs/opt-in-requirements.html) to learn how to opt-in.
+MotionLayout API is now experimental and requires opt-in. See the Kotlin [documentation](https://kotlinlang.org/docs/opt-in-requirements.html) to learn how to opt-in.
