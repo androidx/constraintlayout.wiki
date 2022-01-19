@@ -144,7 +144,8 @@ And can be defined as a distance from the anchor in Dp, or as a percentage of th
    // located at 10dp from the end anchor
    val g1 = createGuidelineFromEnd(10.dp)
 
-   // located at 30% the distance of the total width from the end anchor 
+   // located at 30% the distance of the total width from the end anchor
+   // Eg: for a ConstraintLayout with width of 100dp, the guideline will be at 30dp from the end
    val g2 = createGuidelineFromEnd(0.3f)
 ```
 
