@@ -120,6 +120,14 @@ Additionally, chains can be constrained on their axis to reposition them (by def
       // button1 end will now be constrained to vGuideline2
       end.linkTo(vGuideline2)
    }
+
+   constraint(text1) {
+      // DO NOT DO THIS if you wish to constrain the chain to a different element
+      start.linkTo(vGuideline1)
+      
+      // You can however, change the constrains on the axis not managed by the chain
+      top.linkTo(button1.bottom)
+   }
 ```
 
 ## Guidelines
