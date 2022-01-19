@@ -131,5 +131,21 @@ Additionally, chains can be constrained on their axis to reposition them (by def
 ```
 
 ## Guidelines
+Guidelines can be created with respect to an anchor of the parent (the ConstraintLayout Composable).
+* createGuidelineFromAbsoluteLeft
+* createGuidelineFromStart
+* createGuidelineFromAbsoluteRight
+* createGuidelineFromEnd
+* createGuidelineFromTop
+* createGuidelineFromBottom
+
+And can be defined as a distance from the anchor in Dp, or as a percentage of the total dimension on the respective axis.
+```kotlin
+   // located at 10dp from the end anchor
+   val g1 = createGuidelineFromEnd(10.dp)
+
+   // located at 30% the distance of the total width from the end anchor 
+   val g2 = createGuidelineFromEnd(0.3f)
+```
 
 ## Barriers
