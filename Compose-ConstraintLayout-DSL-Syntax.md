@@ -149,3 +149,22 @@ And can be defined as a distance from the anchor in Dp, or as a percentage of th
 ```
 
 ## Barriers
+Use barriers to be able to constrain to the outermost anchor within a group of elements.
+```kotlin
+   // The barrier will act as an anchorable point that is always situated
+   // at the end-most point of text1 and text2 with an additional 2dp margin
+   val barrier1 = createEndBarrier(text1, text2, margin = 2.dp)
+
+   constrain(button1) {
+      // The barrier guarantees the button never overlaps with text1 or text2
+      start.linkTo(barrier1)
+   }
+```
+
+A barrier can be created for each anchor:
+* createAbsoluteLeftBarrier
+* createStartBarrier
+* createAbsoluteRightBarrier
+* createEndBarrier
+* createTopBarrier
+* createBottomBarrier
