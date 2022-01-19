@@ -36,7 +36,7 @@ Both syntax work very much alike with a slight difference in setup.
 # ConstrainScope
 The available API under the ConstrainScope, ie:
 ```kotlin
-constraint(createRefFor("id")) {
+constrain(createRefFor("id")) {
     // The API here
 }
 ```
