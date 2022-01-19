@@ -102,7 +102,7 @@ constrain(name) {
 ```
 # Helpers
 ## Chains
-Create horizontal and vertical chains by passing the ConstrainedLayoutReferences of each Composable that should be in the chain. The order of each reference will be respected in the  chain.
+Create horizontal and vertical chains by passing the ConstrainedLayoutReferences of each Composable that should be in the chain. The order each reference is passed will be reflected in the chain.
 ```kotlin
    // text1 is the head (left-most element) of the chain
    createHorizontalChain(text1, text2, button1, ChainStyle.Packed)
