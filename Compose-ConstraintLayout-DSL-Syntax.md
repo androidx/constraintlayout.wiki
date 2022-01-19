@@ -102,6 +102,25 @@ constrain(name) {
 ```
 # Helpers
 ## Chains
+Create horizontal and vertical chains by passing the ConstrainedLayoutReferences of each Composable that should be in the chain. The order of each reference will be respected in the  chain.
+```kotlin
+   // text1 is the head (left-most element) of the chain
+   createHorizontalChain(text1, text2, button1, ChainStyle.Packed)
+```
+
+Additionally, chains can be constrained on their axis to reposition them (by default, they are constrained to the parent). Do not try to re-define the constraints for the elements in the chain, it will result in unexpected behavior.
+```kotlin
+   // text1 start is constrained to parent.start, button1 end is constrained to parent.end
+   val chain1 = createHorizontalChain(text1, button1)
+
+   constrain(chain1) {
+      // text1 start will now be constrained to vGuideline1
+      start.linkTo(vGuideline1)
+
+      // button1 end will now be constrained to vGuideline2
+      end.linkTo(vGuideline2)
+   }
+```
 
 ## Guidelines
 
