@@ -92,10 +92,10 @@ are all combined in width:
 |barrierMargin                         |    v/hBarrier*         |   createStartBarrier     |
 |constraint_referenced_ids             |  (used in all helpers) |                          |
 |constraint_referenced_tags            |                        |                          |
-|android:maxHeight                     |        ??????          |                          |
-|android:maxWidth                      |        ??????          |                          |
-|android:minHeight                     |        ??????          |                          |
-|android:minWidth                      |        ??????          |                          |
+|android:maxHeight                     |  height: { max: 300 }  |                          |
+|android:maxWidth                      |  width: { max: 300 }   |                          |
+|android:minHeight                     |  height: { min: 300 }  |                          |
+|android:minWidth                      |  width: { min: 300 }   |                          |
 |barrierAllowsGoneWidgets              |    v/hBarrier*         |   createStartBarrier*    |
 |chainUseRtl                           |   Not implemented      |  createHorizontalChain() |
 |animateRelativeTo                     |   MotionLayout*        |                          |
