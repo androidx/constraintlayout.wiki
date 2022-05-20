@@ -22,7 +22,7 @@ MotionLayout API is now experimental and requires opt-in. See the Kotlin [docume
 - androidx.constraintlayout.compose.layoutId `tag` parameter is now null by default, so it’s interchangeable with androidx.compose.ui.layout.layoutId
 
 ## MotionLayout
-- Fixed: Not reflecting child size changes cause by recomposition
+- Fixed: Not reflecting child size changes caused by recomposition
 - Gone<->Visible components are now animated as expected
 - Disabled an internal debugging flag that affected runtime performance
 
