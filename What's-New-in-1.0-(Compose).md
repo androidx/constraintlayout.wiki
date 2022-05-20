@@ -10,11 +10,6 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 - See the syntax for MotionLayout JSON [here](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax)
 - MotionLayout is **Experimental**
 
-# New in Compose 1.0.0
-First stable release of the Compose version of the library.
-
-MotionLayout API is now experimental and requires opt-in. See the Kotlin [documentation](https://kotlinlang.org/docs/opt-in-requirements.html) to learn how to opt-in.
-
 # New in Compose 1.0.1
 ## ConstraintLayout
 - Fixed [#572](https://github.com/androidx/constraintlayout/issues/572): Vertical margin and gone margin of chains not applied
@@ -29,3 +24,8 @@ MotionLayout API is now experimental and requires opt-in. See the Kotlin [docume
 MotionLayout API is experimental and requires opt-in. See the Kotlin [documentation](https://kotlinlang.org/docs/opt-in-requirements.html) to learn how to opt-in.
 ## Known Issues
 - MotionLayout [#526](https://github.com/androidx/constraintlayout/issues/526): Possible crash when using compose 1.1.X
+
+# New in Compose 1.0.0
+First stable release of the Compose version of the library.
+
+MotionLayout API is now experimental and requires opt-in. See the Kotlin [documentation](https://kotlinlang.org/docs/opt-in-requirements.html) to learn how to opt-in.
