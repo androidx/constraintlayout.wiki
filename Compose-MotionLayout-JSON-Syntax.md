@@ -254,6 +254,16 @@ Transitions: {
         from: 'start',
         to: 'end',
         pathMotionArc: 'startHorizontal',
+        duration: 900
+        staggered: 0.4,
+        onSwipe: {
+                anchor: 'box1',
+                maxVelocity: 4.2,
+                maxAccel: 3,
+                direction: 'end',
+                side: 'start',
+                mode: 'velocity'
+         }
         KeyFrames: {
         KeyPositions: [
             {
@@ -275,8 +285,59 @@ Transitions: {
     }
 }
 ```
+* start - id of the ConstraintSet to start at
+* to - id of the ConstraintSet to end at
+* duration - the time the transition will take to happen
+* pathMotionArc - move in quarter ellipse arcs 
+* staggered - objects move in as staggered fashion. Ether based on start position or stagger value 
+* onSwipe - allow drag gestures to control the transition (See below)
+* KeyFrames - modify points between the transitions
+
 The above is a transition from ConstraintSet "start" to ConstraintSet "end" paths with move in an Arc (quarter ellipse) starting horizontally.
 It also contains Keframes of type keyCycle and KeyPosition.
+
+# OnSwipe
+(new for 1.1.0-alpha01)
+
+Adding this section allows you to control gestures with swiping.
+*    `anchor`          - The Composable you wish your finger to track
+*    `side`            - The side of the anchor Composable your finger will track
+*    `direction`       - direction of you motion
+*    `scale`           - a scale factor to magnify your motion
+*    `maxVelocity`     - The maximum speed you can make progress at (progress per second) 
+*    `maxAccel`        -  The maximum the system can accelerate progress changes (progress per second per second) 
+*    `mode`            - Spring or velocity mode. 
+*    `touchUp`         - What happens on lifting your finger
+*    `springMass`      - The mass of the Spring in spring mode
+*    `springStiffness` - The stiffness of the spring in spring mode
+*    `springDamping`   - The damping of the spring spring mode
+*    `stopThreshold`   - The speed threshold below which the animation is ended in spring mode
+*    `springBoundary`  - what happens when the spring hits the target (0 or 1) overshoot or bounce
+
+## Spring v. Velocity mode
+
+Spring mode simulates a spring pulling to the destination (0 or 1)
+Velocity mode brings you to rest at the destination
+* in under the _duration_ time
+* keeping the velocity below maxVelocity
+* moving such that it is continuous in change of velocity (no sudden jumps in speed)
+* with a maximum acceleration
+
+## property values
+
+*    **anchor** : 'id'
+*    **side** : "top", 'left', 'right', 'bottom', 'middle', 'start", 'end'
+*    **direction** : up", "down", "left", "right", "start", "end"
+*    **scale** : 1.0
+*    **maxVelocity** : 4.0
+*    **maxAccel** : 1.2
+*    **mode** : "velocity", "spring"
+*    **touchUp** : "autocomplete", "toStart", "toEnd", "stop", "decelerate", "decelerateComplete", "neverCompleteStart", "neverCompleteEnd"
+*    **springMass** : 1.0
+*    **springStiffness** : 400
+*    **springDamping** : 10
+*    **stopThreshold** : 0.01
+*    **springBoundary** : "overshoot", "bounceStart", "bounceEnd", "bounceBoth"
 
 # KeyFrames
 We currently only support 3 types of keyFrames.
