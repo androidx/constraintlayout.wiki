@@ -168,6 +168,62 @@ Support the following key words
 * rotationZ
 * visibility (= visible, invisible, gone) 
 * custom - custom properties
+* motion { ... } - motion properties
+
+### MotionProperties
+Within a Constraint section you can have a MotionSection
+The MotionSection of the starting ConstraintSet modifies a Transitions behavior 
+```JSON5
+motion: {
+    pathArc : 'startHorizontal',
+    stagger: 3,
+    quantize: [6, 'overshoot', 32]
+    easing: 'overshoot'
+}
+```
+#### pathArc
+This has the Motion of the Composable move in a quarter ellipse
+It has 4 possible values:
+* none - travel in default monotonic spline 
+* startHorizontal - indicate the it starts going horizontal arching till it ends vertical 
+* startVertical - indicate the it starts going vertical arching till it ends horizontal 
+* flip - indicate the it starts going vertical and alternate between horizontal and vertical at each KeyPosition
+
+#### stagger
+    The stagger sets the order of this Composable in the staggered moves.
+     To use this you add "staggered" to the transition  where 0.0 means not staggering and 1.0 means 1 at a time.
+```JSON
+  Transitions: {
+           default: {
+               staggered: 0.4
+           }
+   }
+```
+#### quantize
+Quantize cause the transition of this composable to happen in steps. 
+ `quantize: 10` means it will make 12 jumps in motion at progress 0.0 then 0.1, 0.2, etc. till it progress hits 1.0.
+  (Like a watch ticking) 
+  
+  Quantize can take a list of 3 values  `quantize: [steps, easing, phase]`
+  * steps is the number of jumps
+  * easing is the shape of the jump (See easing for all options on easing)
+  * phase is when to start the jumps within that 1/steps sections of the progress
+
+  for example  `quantize: [6, 'overshoot', 0]`
+   The jumps can be designed to be non discreet yet quantized. (like click stops on a dial)
+   the above will move in 6 steps overshooting and bouncing back.
+   The 0 is the phase of when the step occurs  (almost always = 0)
+  
+    
+#### easing
+Easing specifies the rate of change of progress.
+This takes about 3 different forms
+
+* named easing curves: `easeInOut`, `easeIn `, `easeOut`, `linear`, `bounce`, `overshoot` or `anticipate`
+* cubic like you see in css : `cubic(0.34, 1.56, 0.64, 1)`
+* evenly spaced monotonic spline starting at 0 ending at 1 : `spline(0,1.2,1)` , `spline(0, 0.05, 0.1, 0.8, 0.9, 1)`
+ 
+ 
 ### Custom Properties
 For compose custom properties must be extracted and set manually. 
 So for a typical custom property set:
