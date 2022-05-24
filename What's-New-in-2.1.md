@@ -1,3 +1,7 @@
+# New in 2.1.4
+## MotionLayout
+* Gone<->Visible components are now animated as expected
+
 # New features in 2.1.3
 * add guidelineUseRtl
 * add json dump getSceneString() to ConstraintLayout
