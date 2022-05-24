@@ -1,5 +1,11 @@
 Welcome to the constraintlayout wiki!
 
+# ConstraintLayout-compose 1.1
+
+See [[What's New in 1.1 (Compose)]]
+
+* [OnSwipe Syntax](Compose-MotionLayout-JSON-Syntax#onswipe)
+
 # ConstraintLayout-compose 1.0
 
 See [[What's New in 1.0 (Compose)]]
