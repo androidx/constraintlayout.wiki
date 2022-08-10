@@ -2,6 +2,10 @@ Welcome to the constraintlayout wiki!
 
 # Useful Links
 
+* [ConstraintLayout](https://developer.android.com/training/constraint-layout) - introduction to ConstraintLayout
+* [MotionTags](https://goo.gle/MotionTags) - a series of short videos on various tags of MotionLayout
+
+
 # Performance
 
 * [ConstraintLayout Performance](ConstraintLayout-performance)
