@@ -1,8 +1,14 @@
-Welcome to the constraintlayout wiki!
+Welcome to the Constraintlayout wiki!
 
-# Useful Links
+# Useful External Links
 
-* [ConstraintLayout](https://developer.android.com/training/constraint-layout) - introduction to ConstraintLayout
+### [ConstraintLayout](https://developer.android.com/training/constraint-layout)
+
+* [ConstraintLayout tutorial](https://www.raywenderlich.com/9475-constraintlayout-tutorial-for-android-complex-layouts)
+
+
+### [MotionLayout](https://developer.android.com/training/constraint-layout/motionlayout)
+
 * [MotionTags](https://goo.gle/MotionTags) - a series of short videos on various tags of MotionLayout
 
 
