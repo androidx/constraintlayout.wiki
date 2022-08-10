@@ -15,6 +15,7 @@ Welcome to the Constraintlayout wiki!
 # Performance
 
 * [ConstraintLayout Performance](ConstraintLayout-performance)
+* [MotionLayout Performance](MotionLayout-performance)
 
 # ConstraintLayout-compose 1.1
 
