@@ -4,6 +4,8 @@ Welcome to the constraintlayout wiki!
 
 # Performance
 
+* [ConstraintLayout Performance](ConstraintLayout-performance)
+
 # ConstraintLayout-compose 1.1
 
 See [[What's New in 1.1 (Compose)]]
