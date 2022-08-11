@@ -10,6 +10,8 @@ Welcome to the Constraintlayout wiki!
 ### [MotionLayout](https://developer.android.com/training/constraint-layout/motionlayout)
 
 * [MotionTags](https://goo.gle/MotionTags) - a series of short videos on various tags of MotionLayout
+* [Introduction to motionLayout](https://medium.com/google-developers/introduction-to-motionlayout-part-i-29208674b10d) - [part1](https://medium.com/google-developers/introduction-to-motionlayout-part-i-29208674b10d), [part2](https://medium.com/google-developers/introduction-to-motionlayout-part-ii-a31acc084f59), [part III](https://medium.com/google-developers/introduction-to-motionlayout-part-iii-47cd64d51a5) , [part IV - keyframes](https://medium.com/google-developers/defining-motion-paths-in-motionlayout-6095b874d37)
+
 
 
 # Performance
