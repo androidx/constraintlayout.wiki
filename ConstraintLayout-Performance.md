@@ -59,9 +59,13 @@ Views that are wrap in both horizontal and vertical can sometimes generate multi
 ### Barriers can be expensive
 
 ### Simple constraints are best.
-These get solved by
+
+Simple constraints can be solved by the solver. All are fast
+This is roughly the order of performance
 1. Constraints to Parent
-2. Constraints to Guidelines
-3. Constraints to anchors constrained to parent
-4. Constraints to anchors a fixed with away from anchor constrained to parent
+2. Simple center constraint of a fixed with Widget
+3. Constraints to Guidelines
+4. Constraints to anchors constrained to parent
+5. Constraints to anchors a fixed with away from anchor constrained to parent
  
+This assumes ConstraintLayout is not wrap content.
