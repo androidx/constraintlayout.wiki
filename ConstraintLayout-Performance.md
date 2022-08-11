@@ -44,3 +44,24 @@ The computation scales greater than linear so if it is small the performance is 
 Because of the complex relationship between the constrained widgets and the bounds of the ConstraintLayout it tends to push
 all equations into the solver 
 
+### Guidelines faster than chains.
+
+If the layout is simple such as a left and right button.
+Connecting the buttons to a center guideline is more efficient. 
+
+### Aspect ratio can be very expensive
+
+Typically Horizontal and vertical constraints are independent  (except in wrap/wrap text)
+
+### Wrap/wrap
+Views that are wrap in both horizontal and vertical can sometimes generate multiple passes 
+
+### Barriers can be expensive
+
+### Simple constraints are best.
+These get solved by
+1. Constraints to Parent
+2. Constraints to Guidelines
+3. Constraints to anchors constrained to parent
+4. Constraints to anchors a fixed with away from anchor constrained to parent
+ 
