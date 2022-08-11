@@ -35,16 +35,16 @@ Generally speaking not much can be done about inflation time. More Views/Attribu
 The way a layout is designed can greatly affect the performance. 
 
 There are some simple rules to guide performance.
-### If you are laying out less than 6 widgets widgets layout performance is probably not your problem
+### * If you are laying out less than 6 widgets widgets layout performance is probably not your problem
 
 The computation scales greater than linear so if it is small the performance is very fast.
 
-### Avoid making the ConstraintLayout wrap content 
+### * Avoid making the ConstraintLayout wrap content 
 
 Because of the complex relationship between the constrained widgets and the bounds of the ConstraintLayout it tends to push
 all equations into the solver 
 
-### Guidelines faster than chains.
+### * Guidelines faster than chains.
 
 If the layout is simple such as a left and right button.
 Connecting the buttons to a center guideline is more efficient. 
@@ -53,12 +53,12 @@ Connecting the buttons to a center guideline is more efficient.
 
 Typically Horizontal and vertical constraints are independent  (except in wrap/wrap text)
 
-### Wrap/wrap
+### * Wrap/wrap
 Views that are wrap in both horizontal and vertical can sometimes generate multiple passes 
 
-### Barriers can be expensive
+### * Barriers can be expensive
 
-### Simple constraints are best.
+### * Simple constraints are best.
 
 Simple constraints can be solved by the solver. All are fast
 This is roughly the order of performance
