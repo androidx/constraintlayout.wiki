@@ -20,3 +20,13 @@ Welcome to the Constraintlayout wiki!
 * [MotionLayout Performance](MotionLayout-performance)
 
 # [Releases](Releases)
+
+Latest:
+constraintlayout 2.2.0-alpha03
+constraintlayout-Compose 1.1.0-alpha03
+constraintlayout-core 1.1.0-alpha03
+
+Stable:
+constraintlayout 2.1.4
+constraintlayout-Compose 1.0.1
+ 
