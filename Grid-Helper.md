@@ -4,16 +4,6 @@ Grid Helper is a new new ConstraintLayout Helper. It offers the capability to ea
 
 ## How to use the Grid Helper?
 
-### Grid's Attributes
-The Grid helper has different custom attributes, including:
-* **grid_rows** and **grid_columns**: specifies the number of rows and columns will be created for the grid form. If only one of the value is set (e.g., grid_rows), the other value (grid_columns)would be calculated based on the number of widgets in a Grid.
-* **grid_spans**: offers the capability to span a widget across multiple rows and columns. The format of a span is Position:RowxColumn. Position means the top and left most position of the spanned area. Row and Column imply the height and the width of the spanned area.
-* **grid_skips**: enables skip certain positions in the grid and leave them blank. The format of a skip is the same with the grid_spans.
-* **grid_orientation**: defines how the associated widgets will be arranged - vertically or horizontally.
-* **grid_horizontalGaps** and **grid_verticalGaps**: add margin horizontally and vertically between widgets.
-* **grid_rowWeights** and **grid_columnWeights**: specify the weight of each row / column - default weight is 1.
-
-
 To learn how to use the Grid Helper, let's introduce the basic concept of the Grid Helper starting with building a layout below.
 
 <img src="https://user-images.githubusercontent.com/20599348/185007362-9089f7f6-a9ad-41c3-8ef3-4011d921b7e3.png" height="250">
@@ -229,8 +219,16 @@ Similar to the example above, we could keep including a Grid into another. The f
 
 In addition to the demos shown above, the Grid helper can also be used to build more concrete layouts. Those examples can also be found on [Github](https://github.com/androidx/constraintlayout/tree/main/projects/GridExperiments/app/src/main/res/layout)
 
-<img src="https://user-images.githubusercontent.com/20599348/185028089-2e796fbe-96fa-41b8-a14e-dbb9674cd079.png" height="300">
+<img src="https://user-images.githubusercontent.com/20599348/185028089-2e796fbe-96fa-41b8-a14e-dbb9674cd079.png" height="350">
 
+## Grid's Attributes
+From the demos above, we know that the Grid helper has different custom attributes, including:
+* **grid_rows** and **grid_columns**: specifies the number of rows and columns will be created for the grid form. If only one of the value is set (e.g., grid_rows), the other value (grid_columns)would be calculated based on the number of widgets in a Grid.
+* **grid_spans**: offers the capability to span a widget across multiple rows and columns. The format of a span is Position:RowxColumn. Position means the top and left most position of the spanned area. Row and Column imply the height and the width of the spanned area.
+* **grid_skips**: enables skip certain positions in the grid and leave them blank. The format of a skip is the same with the grid_spans.
+* **grid_orientation**: defines how the associated widgets will be arranged - vertically or horizontally.
+* **grid_horizontalGaps** and **grid_verticalGaps**: add margin horizontally and vertically between widgets.
+* **grid_rowWeights** and **grid_columnWeights**: specify the weight of each row / column - default weight is 1.
 
 ## Limitations
 Although the Grid Helper can be used to build different layouts, there are two known issues:
