@@ -19,6 +19,19 @@ Welcome to the Constraintlayout wiki!
 * [ConstraintLayout Performance](ConstraintLayout-performance)
 * [MotionLayout Performance](MotionLayout-performance)
 
+# ConstraintLayout Views
+* [MotionEffect](MotionEffect)
+* [Foldable Support](Foldable-Support)
+* [ViewTransition](ViewTransition)
+
+# ConstraintLayout Compose
+* [ConstraintLayout](Introduction-to-ConstraintLayout-in-Compose)
+* [MotionLayout](Introduction-to-MotionLayout-in-Compose)
+* [DSL Syntax](Compose-ConstraintLayout-DSL-Syntax)
+* [JSON5 Syntax](ConstraintSet-JSON5-syntax)
+* [XML/JSON/DSL table](XML--to-JSON-and-DSL-for-ConstraintSet-attributes)
+
+
 # Releases
 
 [Details...](Releases)
@@ -32,14 +45,3 @@ Stable:
 * constraintlayout 2.1.4
 * constraintlayout-Compose 1.0.1
  
-# ConstraintLayout Views
-* [MotionEffect](MotionEffect)
-* [Foldable Support](Foldable-Support)
-* [ViewTransition](ViewTransition)
-
-# ConstraintLayout Compose
-* [ConstraintLayout](Introduction-to-ConstraintLayout-in-Compose)
-* [MotionLayout](Introduction-to-MotionLayout-in-Compose)
-* [DSL Syntax](Compose-ConstraintLayout-DSL-Syntax)
-* [JSON5 Syntax](ConstraintSet-JSON5-syntax)
-* [XML/JSON/DSL table](XML--to-JSON-and-DSL-for-ConstraintSet-attributes)
