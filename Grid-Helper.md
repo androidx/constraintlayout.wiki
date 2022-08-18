@@ -218,7 +218,8 @@ Similar to the example above, we could keep including a Grid into another. The f
 <img src="https://user-images.githubusercontent.com/20599348/185027655-20cd31e2-c99f-4c80-b7a1-6e851097d185.png" height="250">
 
 In addition to the demos shown above, the Grid helper can also be used to build more concrete layouts. Those examples can also be found on [Github](https://github.com/androidx/constraintlayout/tree/main/projects/GridExperiments/app/src/main/res/layout)
-<img src="https://user-images.githubusercontent.com/20599348/185200933-3ec9bff0-f326-44e1-a1aa-44562aec33db.png" height="350">
+<img src="https://user-images.githubusercontent.com/20599348/185486114-1089a37a-994b-48a6-858b-72670f60e472.png" height="350">
+
 
 ## Grid's Attributes
 From the demos above, we know that the Grid helper has different custom attributes, including:
