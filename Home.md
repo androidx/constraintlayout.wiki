@@ -26,10 +26,13 @@ Welcome to the Constraintlayout wiki!
 
 # ConstraintLayout Compose
 * [ConstraintLayout](Introduction-to-ConstraintLayout-in-Compose)
-* [MotionLayout](Introduction-to-MotionLayout-in-Compose)
 * [DSL Syntax](Compose-ConstraintLayout-DSL-Syntax)
 * [JSON5 Syntax](ConstraintSet-JSON5-syntax)
 * [XML/JSON/DSL table](XML--to-JSON-and-DSL-for-ConstraintSet-attributes)
+
+# MotionLayout Compose
+* [MotionLayout](Introduction-to-MotionLayout-in-Compose)
+* [MotionLayout DSL Syntax](Compose-MotionLayout-DSL-Syntax)
 
 
 # Releases
