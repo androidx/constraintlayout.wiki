@@ -8,7 +8,7 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 
 # New in Compose 1.1.0-alpha04
 ## ConstraintLayout
-- Allow referencing helpers when creating guidelines
+- Allow referencing helpers when creating barriers
 - Added API for Flow helper. See [createFlow](https://github.com/androidx/constraintlayout/blob/7679dba9e24aab0f162ea74bfd151f8798083512/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/ConstraintLayoutBaseScope.kt#L418)
 ## MotionLayout
 - Added a DSL for MotionScene. See [MotionSceneScope](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/MotionSceneScope.kt#L114)
