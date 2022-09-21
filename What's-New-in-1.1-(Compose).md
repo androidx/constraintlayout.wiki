@@ -5,6 +5,7 @@ Constraints can be created either via a Kotlin DSL (in modifiers or as a separat
 Various examples can be found in [this project](https://github.com/androidx/constraintlayout/tree/main/projects/ComposeConstraintLayout).
 
 - See the syntax for [OnSwipe](Compose-MotionLayout-JSON-Syntax#onswipe)
+- [MotionLayout DSL Syntax](Compose-MotionLayout-DSL-Syntax)
 
 # New in Compose 1.1.0-alpha04
 ## ConstraintLayout
