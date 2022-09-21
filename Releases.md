@@ -4,6 +4,7 @@
 See [[What's New in 1.1 (Compose)]]
 
 * [OnSwipe Syntax](Compose-MotionLayout-JSON-Syntax#onswipe)
+* [MotionLayout DSL Syntax](Compose-MotionLayout-DSL-Syntax)
 
 # ConstraintLayout-compose 1.0
 
