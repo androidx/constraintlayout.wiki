@@ -17,7 +17,7 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 ## MotionCarousel
 - Carousel API for Compose using MotionLayout
 ## Known Issues
-- Content may not remeasure properly if it doesn’t recompose together with the ConstraintLayout/MotionLayout parent. For MotionLayout, you may use MotionLayoutFlag.FullMeasure as a workaround.
+- Content may not remeasure properly if it doesn’t recompose together with the ConstraintLayout/MotionLayout parent.
 
 
 # New in Compose 1.1.0-alpha01
