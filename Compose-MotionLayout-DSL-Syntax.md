@@ -113,8 +113,25 @@ fun Spring(
 ## KeyFrames
 You may define KeyAttributes, KeyPositions and KeyCycles.
 
-With each type of KeyFrame you must indicate which widgets its referencing at its values at different position in time.
+With each type of KeyFrame you must indicate which widgets its referencing at its values at different positions of the progress (from 0 to 100).
 
+For example: 
+```kotlin
+Transition {
+    val imgRef = createRefFor("img")
+    keyAttributes(imgRef) {
+        // Rotate 45 degrees left at 25% of the progress
+        frame(25) {
+            rotationZ = -45f
+        }
+
+        // Rotate 45 degrees right at 75% of the progress
+        frame(75) {
+            rotationZ = 45f
+        }
+    }
+}
+```
 
 # ConstraintSet
 See [ConstraintSet DSL](Compose-ConstraintLayout-DSL-Syntax#constraintset).
