@@ -61,8 +61,60 @@ MotionScene {
 # Transition
 
 ## OnSwipe
+Defining the `onSwipe` allows you to control the animation progress with gestures.
+
+The most basic `OnSwipe` requires the `anchor` to track, `direction` and `side` of the Swipe.
+```
+Transition {
+    val boxRef = createRefFor("box")
+    onSwipe = OnSwipe(
+        anchor = boxRef,
+        side = SwipeSide.Middle,
+        direction = SwipeDirection.Up
+    )
+}
+```
+
+**Parameters**
+* `anchor: ConstrainedLayoutReference` - The Composable you wish your finger to track
+* `side: SwipeSide` - The side of the anchor Composable your finger will track
+* `direction: SwipeDirection` - direction of you motion
+* `dragScale: Float` - a scale factor to magnify your motion
+* `dragThreshold: Float` - Minimum drag distance
+* `dragAround: ConstrainedLayoutReference?` - 
+* `limitBoundsTo: ConstrainedLayoutReference?` - 
+* `onTouchUp: SwipeTouchUp = SwipeTouchUp.AutoComplete` - What happens on lifting your finger
+* `mode: SwipeMode` - Spring or Velocity mode
+
+### SwipeMode
+Defines the animation of the swipe after lifting your finger. It may be either `Velocity` or `Spring`.
+
+Note that each mode has its own parameters.
+
+**Velocity**
+```kotlin
+fun Velocity(
+    maxVelocity: Float = 4f,
+    maxAcceleration: Float = 1.2f
+)
+```
+
+**Spring**
+```kotlin
+fun Spring(
+    mass: Float = 1f,
+    stiffness: Float = 400f,
+    damping: Float = 10f,
+    threshold: Float = 0.01f,
+    boundary: SpringBoundary = SpringBoundary.Overshoot
+)
+```
 
 ## KeyFrames
+You may define KeyAttributes, KeyPositions and KeyCycles.
+
+With each type of KeyFrame you must indicate which widgets its referencing at its values at different position in time.
+
 
 # ConstraintSet
 See [ConstraintSet DSL](Compose-ConstraintLayout-DSL-Syntax#constraintset).
