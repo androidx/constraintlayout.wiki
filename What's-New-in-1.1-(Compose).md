@@ -10,7 +10,6 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 # New in Compose 1.1.0-alpha04
 ## ConstraintLayout
 - Allow referencing helpers when creating barriers
-- Added API for Flow helper. See [createFlow](https://github.com/androidx/constraintlayout/blob/7679dba9e24aab0f162ea74bfd151f8798083512/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/ConstraintLayoutBaseScope.kt#L418)
 ## MotionLayout
 - Added a DSL for MotionScene.
   - See [MotionLayout DSL Syntax](Compose-MotionLayout-DSL-Syntax)
@@ -21,6 +20,11 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 ## MotionCarousel
 - Carousel API for Compose using MotionLayout
   - See [MotionCarousel.kt](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/MotionCarousel.kt#L155)
+## Flow Helper
+- Added API for ConstraintSet DSL
+  - See [createFlow](https://github.com/androidx/constraintlayout/blob/7679dba9e24aab0f162ea74bfd151f8798083512/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/ConstraintLayoutBaseScope.kt#L418)
+- Added API for ConstraintSet JSON
+  - See [FlowDemo.kt](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/FlowDemo.kt)
 ## Known Issues
 - Content may not remeasure properly if it doesn’t recompose together with the ConstraintLayout/MotionLayout parent.
 
