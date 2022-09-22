@@ -64,7 +64,7 @@ MotionScene {
 Defining the `onSwipe` allows you to control the animation progress with gestures.
 
 The most basic `OnSwipe` requires the `anchor` to track, `direction` and `side` of the Swipe.
-```
+```kotlin
 Transition {
     val boxRef = createRefFor("box")
     onSwipe = OnSwipe(
