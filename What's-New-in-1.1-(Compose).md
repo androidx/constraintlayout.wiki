@@ -12,8 +12,11 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 - Allow referencing helpers when creating barriers
 - Added API for Flow helper. See [createFlow](https://github.com/androidx/constraintlayout/blob/7679dba9e24aab0f162ea74bfd151f8798083512/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/ConstraintLayoutBaseScope.kt#L418)
 ## MotionLayout
-- Added a DSL for MotionScene. See [MotionSceneScope](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/MotionSceneScope.kt#L114)
-- Added a DSL for Transition. See [TransitionScope](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/TransitionScope.kt#L86)
+- Added a DSL for MotionScene.
+  - See [MotionLayout DSL Syntax](Compose-MotionLayout-DSL-Syntax)
+  - See [MotionSceneScope](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/MotionSceneScope.kt#L114)
+- Added a DSL for Transition. 
+  - See [TransitionScope](https://github.com/androidx/constraintlayout/blob/07ccee1df8e2872a0821c21ded83fabd0ff1e991/constraintlayout/compose/src/main/java/androidx/constraintlayout/compose/TransitionScope.kt#L86)
 - Support to force remeasure on every frame with MotionLayoutFlag.FullMeasure
 ## MotionCarousel
 - Carousel API for Compose using MotionLayout
