@@ -75,5 +75,7 @@ Various effects created with MotionLabel
         />
 ```
 
+A wide range of looks are possible
 
+![image](https://user-images.githubusercontent.com/15019413/192180289-25ccfc4c-67e6-4607-a142-ca2ddd4ef580.png)
 
