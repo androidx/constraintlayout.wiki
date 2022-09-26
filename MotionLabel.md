@@ -13,23 +13,23 @@ https://user-images.githubusercontent.com/15019413/192176228-3c464821-8022-4ac9-
 Example [layout](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutVerification/app/src/main/res/layout/verification_308.xml) and [MotionScene](https://github.com/androidx/constraintlayout/blob/main/projects/MotionLayoutVerification/app/src/main/res/xml/verification_scene_308.xml)
 
 
-## Tags
+## Attributes
 
- * textPanX - position the text horizontally in the view 0 = center -1 = left justified +1=right justified
- * textPanY - position the text vertically in the view 0=center -1=top, 1=bottom
- * borderRound - round the corners with a fixe radius in dp
- * borderRoundPercent - round the corners proportional to the widget
- * scaleFromTextSize - set a base textSize so that textSize scales from this size. This allows efficient animation of text
- * textOutlineThickness - expand the outline to create a sudo bold effect can be used to animate a bold look
- * textOutlineColor - set the color of the outline of the text useful in achieving types of high contrast text e.g. yellow with black border 
- * textBackground - set a background drawable for the text to allow it to be anything from gradients to pictures.
- * textureWidth - rescale the background texture width
- * textureHeight - rescale the background texture height
- * textBackgroundPanX - pan the background texture in x useful for achieving moving background effects 
- * textBackgroundPanY- pan the background texture in y useful for achieving moving background effects 
- * textBackgroundZoom -  zoom the background texture useful for achieving moving background effects 
- * textBackgroundRotate - rotate the texture 
- * textureEffect - setting to frost produces a frosted texture effects.
+ * `textPanX` - position the text horizontally in the view 0 = center -1 = left justified +1=right justified
+ * `textPanY` - position the text vertically in the view 0=center -1=top, 1=bottom
+ * `borderRound` - round the corners with a fixe radius in dp
+ * `borderRoundPercent` - round the corners proportional to the widget
+ * `scaleFromTextSize` - set a base textSize so that textSize scales from this size. This allows efficient animation of text
+ * `textOutlineThickness` - expand the outline to create a sudo bold effect can be used to animate a bold look
+ * `textOutlineColor` - set the color of the outline of the text useful in achieving types of high contrast text e.g. yellow with black border 
+ * `textBackground` - set a background drawable for the text to allow it to be anything from gradients to pictures.
+ * `textureWidth` - rescale the background texture width
+ * `textureHeight` - rescale the background texture height
+ * `textBackgroundPanX` - pan the background texture in x useful for achieving moving background effects 
+ * `textBackgroundPanY`- pan the background texture in y useful for achieving moving background effects 
+ * `textBackgroundZoom` -  zoom the background texture useful for achieving moving background effects 
+ * `textBackgroundRotate` - rotate the texture 
+ * `textureEffect` - setting to frost produces a frosted texture effects.
 
 textureEffect="frost"
 
