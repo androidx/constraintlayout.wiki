@@ -1,4 +1,6 @@
-MotionLayout based Collapsing toolbar Example
+# MotionLayout based Collapsing toolbar
+
+This is an example of how to use MotionLayout to create a collapsing toolbar
 
 ![swipe](https://user-images.githubusercontent.com/15019413/193868749-92870d67-1912-496d-8ad8-856393b475c5.gif)
 
@@ -15,7 +17,7 @@ This is an example of how to use Compose MotionLayout as a Collapsing toolbar.
 * MotionLayout( progress=s.value/(open_height-close_height))  - motionLayout to setup 
   * Composable being animated
 
-# Sample Code
+# Sample Code implemented using JSON5 syntax
 
 ```kotlin
 @OptIn(ExperimentalMotionApi::class)
