@@ -125,7 +125,6 @@ fun ScrollText() {
     }
 }
 
-
 ```
 
 # Sample Code implemented using MotionLayout DSL syntax
