@@ -127,3 +127,105 @@ fun ScrollText() {
 
 
 ```
+
+# Sample Code implemented using MotionLayout DSL syntax
+
+```Kotlin
+@Composable
+fun ScrollTextDSL() {
+    val scroll = rememberScrollState(0)
+    val big = 250.dp
+    val small = 50.dp
+    var scene = MotionScene() {
+        val start1 = constraintSet {
+            val title = createRefFor("title")
+            val image = createRefFor("image")
+            val icon = createRefFor("icon")
+            constrain(title) {
+                bottom.linkTo(image.bottom)
+                start.linkTo(image.start)
+            }
+            constrain(image) {
+                width = Dimension.matchParent
+                height = Dimension.value(big)
+                top.linkTo(parent.top)
+                customColor("cover", Color(0x000000FF))
+            }
+            constrain(icon) {
+                top.linkTo(image.top, 16.dp)
+                start.linkTo(image.start, 16.dp)
+                alpha = 0f
+            }
+        }
+        val end1 = constraintSet {
+            val title = createRefFor("title")
+            val image = createRefFor("image")
+            val icon = createRefFor("icon")
+            constrain(title) {
+                bottom.linkTo(image.bottom)
+                start.linkTo(icon.end)
+                centerVerticallyTo(image)
+                scaleX = 0.7f
+                scaleY = 0.7f
+            }
+            constrain(image) {
+                width = Dimension.matchParent
+                height = Dimension.value(small)
+                top.linkTo(parent.top)
+                customColor("cover", Color(0xFF0000FF))
+            }
+            constrain(icon) {
+                top.linkTo(image.top, 16.dp)
+                start.linkTo(image.start, 16.dp)
+            }
+        }
+        transition("default", start1, end1) {}
+    }
+
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        modifier = Modifier.verticalScroll(scroll)
+    ) {
+        Spacer(Modifier.height(big))
+        repeat(5) {
+            Text(
+                text = LoremIpsum(222).values.first(),
+                modifier = Modifier
+                    .background(Color.White)
+                    .padding(16.dp)
+            )
+        }
+    }
+    val gap =  with(LocalDensity.current){big.toPx() - small.toPx()}
+    val progress = min(scroll.value / gap, 1f);
+
+    MotionLayout(
+        modifier = Modifier.fillMaxSize(),
+        motionScene = scene,
+        progress = progress
+    ) {
+        Image(
+            modifier = Modifier.layoutId("image"),
+            painter = painterResource(R.drawable.bridge),
+            contentDescription = null,
+            contentScale = ContentScale.Crop
+        )
+        Box(modifier = Modifier
+            .layoutId("image")
+            .background(motionProperties("image").value.color("cover"))) {
+        }
+        Image(
+            modifier = Modifier.layoutId("icon"),
+            painter = painterResource(R.drawable.menu),
+            contentDescription = null
+        )
+        Text(
+            modifier = Modifier.layoutId("title"),
+            text = "San Francisco",
+            fontSize = 30.sp,
+            color = Color.White
+        )
+    }
+}
+
+```
