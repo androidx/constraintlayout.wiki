@@ -11,26 +11,26 @@ are all combined in width:
 }
 ```               
 
-|         XML                          |        JSON            |          DSL             |
-|------------------------------------- |------------------------|--------------------------|
+|         XML                          |        JSON            |          DSL             |    Example (DSL)         |
+|------------------------------------- |------------------------|--------------------------|--------------------------|
 |android:orientation                   |       1*               |                          |
 |android:id                            |       2*               |     createRefFor(...)    |
-|android:visibility                    |     visibility         |                          |
+|android:visibility                    |     visibility         |     visibility =         |  [Visibility.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Visibility.kt) |
 |visibilityMode                        |       N/A              |                          |
-|android:alpha                         |       alpha            |                          |
+|android:alpha                         |       alpha            |     alpha =              |  [Visibility.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Visibility.kt) |
 |android:elevation                     |      translationZ      |                          |
-|android:rotation                      |      rotationZ         |                          |
-|android:rotationX                     |      rotationY         |                          |
-|android:rotationY                     |      rotationX         |                          |
-|android:scaleX                        |       scaleX           |                          |
-|android:scaleY                        |       scaleY           |                          |
+|android:rotation                      |      rotationZ         |     rotationZ =          |  [Transforms.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Transforms.kt#L57) |
+|android:rotationX                     |      rotationY         |     rotationY =          |
+|android:rotationY                     |      rotationX         |     rotationX =          |  [Transforms.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Transforms.kt#L56) |
+|android:scaleX                        |       scaleX           |     scaleX =             |  [CollapsibleToolbar.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/macrobenchmark-app/src/main/java/com/example/macrobenchmark/CollapsibleToolbar.kt#L120) |
+|android:scaleY                        |       scaleY           |     scaleY =             |  [CollapsibleToolbar.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/macrobenchmark-app/src/main/java/com/example/macrobenchmark/CollapsibleToolbar.kt#L121) |
 |pivotAnchor                           |        TBD             |                          |
-|android:transformPivotX               |       pivotX           |                          |
-|android:transformPivotY               |       pivotY           |                          |
+|android:transformPivotX               |       pivotX           |     pivotX =             |  [Transforms.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Transforms.kt#L82) |
+|android:transformPivotY               |       pivotY           |     pivotY =             |
 |transformPivotTarget                  |        TBD             |                          |
-|android:translationX                  |     translationX       |                          |
-|android:translationY                  |     translationY       |                          |
-|android:translationZ                  |     translationZ       |                          |
+|android:translationX                  |     translationX       |     translationX =       |  [Transforms.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Transforms.kt#L67) |
+|android:translationY                  |     translationY       |     translationY =       |  [Transforms.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Transforms.kt#L68) |
+|android:translationZ                  |     translationZ       |     translationZ =       |  [Transforms.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Transforms.kt#L69) |
 |android:layout_width                  |       width            |    height =              |
 |android:layout_height                 |      height            |    height =              |
 |layout_constraintWidth                |      width             |    width =               |
@@ -41,13 +41,13 @@ are all combined in width:
 |android:layout_marginEnd              |      end               |   end.linkTo()           |
 |android:layout_marginLeft             |      left              |   left.linkTo()          |
 |android:layout_marginRight            |      right             |   right.linkTo()         |
-|layout_constraintCircle               |      circular          |   circular()             |
-|layout_constraintCircleRadius         |      circular          |   circular()             |
-|layout_constraintCircleAngle          |      circular          |   circular()             |
-|layout_constraintGuide_begin          | h/vGuideline           | createGuidelineFromStart |
-|layout_constraintGuide_end            | h/vGuideline           | createGuidelineFromStart |
+|layout_constraintCircle               |      circular          |   circular()             |   [test4.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test4.kt) |
+|layout_constraintCircleRadius         |      circular          |   circular()             |   [test4.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test4.kt) |
+|layout_constraintCircleAngle          |      circular          |   circular()             |   [test4.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test4.kt) |
+|layout_constraintGuide_begin          | h/vGuideline           | createGuidelineFromStart() <br/> createGuidelineFromTop() <br/> createGuidelineFromAbsoluteLeft() |   [test.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test.kt#L59) |
+|layout_constraintGuide_end            | h/vGuideline           | createGuidelineFromEnd() <br/> createGuidelineFromBottom() <br/> createGuidelineFromAbsoluteRight() |    [test.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test.kt#L60) |
 |layout_constraintRight_toLeftOf       |       right            | right.linkTo()           |
-|layout_constraintGuide_percent        | h/vGuideline           | createGuidelineFromStart |
+|layout_constraintGuide_percent        | h/vGuideline           | createGuidelineFromStart() <br/> createGuidelineFromTop() <br/> createGuidelineFromAbsoluteLeft() <br/> createGuidelineFromEnd() <br/> createGuidelineFromBottom() <br/> createGuidelineFromAbsoluteRight() |   [Guidelines.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Guidelines.kt#L45)
 |layout_constraintLeft_toLeftOf        |      left              |  left.linkTo()           |
 |layout_constraintLeft_toRightOf       |      left              |  left.linkTo()           |
 |layout_constraintRight_toRightOf      |      left              |  right.linkTo()          |
@@ -57,7 +57,7 @@ are all combined in width:
 |layout_constraintBottom_toBottomOf    |      bottom            |   bottom.linkTo()        |
 |layout_constraintBaseline_toBaselineOf|     baseline           |   baseline.linkTo()      |
 |layout_constraintBaseline_toTopOf     |    baseline            |   baseline.linkTo()      |
-|layout_constraintBaseline_toBottomOf  |    baseline            |    baseline.linkTo()      |
+|layout_constraintBaseline_toBottomOf  |    baseline            |   baseline.linkTo()      |
 |layout_constraintStart_toEndOf        |     start              |   start.linkTo()         |
 |layout_constraintStart_toStartOf      |     start              |   start.linkTo()         |
 |layout_constraintEnd_toStartOf        |      end               |   end.linkTo()           |
@@ -82,14 +82,14 @@ are all combined in width:
 |layout_constraintHeight_min           |      height            |    height =              |
 |layout_constraintHeight_max           |      height            |    height =              |
 |layout_constraintHeight_percent       |      height            |    height =              |
-|layout_constraintDimensionRatio       |   height/width         |    ????                  |
-|layout_constraintHorizontal_weight    |      ???               |                          |
-|layout_constraintVertical_weight      |      ???               |                          |
-|layout_constraintHorizontal_chainStyle|      hChain            | createHorizontalChain()  |
-|layout_constraintVertical_chainStyle  |      vChain            |  createVerticalChain()   |
+|layout_constraintDimensionRatio       |   height/width         | width = Dimension.value(100.dp) <br/> height = Dimension.ratio("x:y") |  [Ratio.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/constraint/dsl/Ratio.kt#L39)
+|layout_constraintHorizontal_weight    |      ???               |    horizontalChainWeight =  |  [Chains.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Chains.kt#L53) |
+|layout_constraintVertical_weight      |      ???               |    verticalChainWeight =    |  [Chains.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Chains.kt#L79)
+|layout_constraintHorizontal_chainStyle|      hChain            | createHorizontalChain()  |   [Chains.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Chains.kt#L47) |
+|layout_constraintVertical_chainStyle  |      vChain            |  createVerticalChain()   |   [Chains.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Chains.kt#L73)
 |layout_wrapBehaviorInParent           |     ???                |                          |
-|barrierDirection                      |    v/hBarrier*         |   createStartBarrier     |
-|barrierMargin                         |    v/hBarrier*         |   createStartBarrier     |
+|barrierDirection                      |    v/hBarrier*         |   createStartBarrier() <br/> createAbsoluteLeftBarrier() <br/> createTopBarrier()  <br/> createEndBarrier() <br/> createAbsoluteRightBarrier() <br/> createBottomBarrier() |   [Barriers.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/dsl-verification/src/main/java/com/example/dsl_verification/constraint/Barriers.kt#L50) |
+|barrierMargin                         |    v/hBarrier*         |   createStartBarrier ... |
 |constraint_referenced_ids             |  (used in all helpers) |                          |
 |constraint_referenced_tags            |                        |                          |
 |android:maxHeight                     |  height: { max: 300 }  |                          |
@@ -112,7 +112,8 @@ are all combined in width:
 |quantizeMotionPhase                   |   MotionLayout*        |                          |
 |quantizeMotionInterpolator            |   MotionLayout*        |                          |
 
-    1* - By convention helpers will be explicetly vertical or horizontal (vBarrier or hBarrier)
-    2* - The id is usually the lable 
+    1* - By convention helpers will be explicitly vertical or horizontal (vBarrier or hBarrier)
+    2* - The id is usually the label 
     MotionLayout* - These features of MotionLayout are not implemented.
-Helpers flow,barrier are not implemented
+
+Helpers flow, barrier are not implemented
