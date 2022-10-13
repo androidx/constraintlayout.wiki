@@ -107,9 +107,9 @@ are all combined in width:
 |flow_maxElementsWrap                  |     maxElement         |   maxElement =           | [FlowDslDemo.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/FlowDslDemo.kt#L129) (DSL) <br/> [FlowDemo4.kt](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/FlowDemo4.kt#L160) (JSON) |
 |constraint_referenced_ids             |  contains              |                          |  [FlowDslDemo.kt](https://github.com/androidx/constraintlayout/blob/24cfab8d390b1cd5758185ebda1f4bb62e02db10/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/FlowDslDemo.kt#L201) (DSL) <br/> [FlowDemo.kt](https://github.com/androidx/constraintlayout/blob/24cfab8d390b1cd5758185ebda1f4bb62e02db10/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/FlowDemo.kt#L100) (JSON) |
 |constraint_referenced_tags            |                        |                          |
-|android:maxHeight (?)                 |  height: { max: 300 }  |                          |   (DSL) <br/> (JSON) |   
-|android:maxWidth (?)                  |  width: { max: 300 }   |                          |   (DSL) <br/> (JSON) |
-|android:minHeight (?)                 |  height: { min: 300 }  |                          |   (DSL) <br/> (JSON) |  
+|android:maxHeight (?) v.s. layout_constraintHeight_max |  height: { max: 300 }  |                          |   (DSL) <br/> (JSON) |   
+|android:maxWidth (?) v.s. layout_constraintWidth_max   |  width: { max: 300 }   |                          |   (DSL) <br/> (JSON) |
+|android:minHeight (?) v.s. layout_constraintHeight_min |  height: { min: 300 }  |                          |   (DSL) <br/> (JSON) |  
 |android:minWidth (?) v.s. layout_constraintWidth_min  |  width: { min: 300 }   |                          |   (DSL) <br/> (JSON) |
 |chainUseRtl                           |   Not implemented      |  createHorizontalChain() |
 |animateRelativeTo (?)                 |   MotionLayout*        |                          |   (DSL) <br/> [ConstraintMotionProps.kt](https://github.com/androidx/constraintlayout/blob/7dadfc7b5de599bb1236d2406457195da31f4b23/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/ConstraintMotionProps.kt#L757) (JSON) |
