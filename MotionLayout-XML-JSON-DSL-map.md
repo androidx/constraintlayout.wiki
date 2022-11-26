@@ -44,7 +44,7 @@ MotionScene XML contains
 |--------------------- |------------------------|--------------------------|--------------------------|
 |  dragScale           |    scale:              |                          |                          |
 |  dragThreshold       |    threshold:          |                          |                          |
-|  autoCompleteMode    |                        |                          |                          |
+|  autoCompleteMode    |    mode:               |                          |                          |
 |  maxVelocity         |   maxVelocity:         |                          |                          |
 |  maxAcceleration     |   maxAccel:            |                          |                          |
 |  springMass          |   springMass:          |                          |                          |
@@ -63,8 +63,8 @@ MotionScene XML contains
 |  onTouchUp           |    touchUp:            |                          |                          |
  
 
-#OnClick
-N/A
+#OnClick Not available 
+ 
 |         XML          |        JSON            |          DSL             |    Example               |
 |--------------------- |------------------------|--------------------------|--------------------------|
 |  targetId            |                        |                          |                          |
