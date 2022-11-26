@@ -27,42 +27,44 @@ MotionScene XML contains
 |         XML                 |        JSON            |          DSL             |    Example               |
 |---------------------------- |------------------------|--------------------------|--------------------------|
 |  android:id                 |                        |                          |                          |
-|  constraintSetStart         |                        |                          |                          |
-|  constraintSetEnd           |                        |                          |                          | 
-|  transitionDisable          |                        |                          |                          | 
-|  layoutDuringTransition     |                        |                          |                          | 
-|  autoTransition             |                        |                          |                          | 
+|  constraintSetStart         |       to:              |                          |                          |
+|  constraintSetEnd           |      From:             |                          |                          | 
+|  transitionDisable          |   TBD                  |                          |                          | 
+|  layoutDuringTransition     |   N/A                  |                          |                          | 
+|  autoTransition             |   TBD                  |                          |                          | 
 |  motionInterpolator         |                        |                          |                          | 
-|  duration                   |                        |                          |                          | 
-|  staggered                  |                        |                          |                          | 
-|  transitionFlags            |                        |                          |                          | 
+|  duration                   |  duration              |                          |                          | 
+|  staggered                  |  staggered             |                          |                          | 
+|  transitionFlags            |  N/A                   |                          |                          | 
+|  pathMotionArc              |  pathMotionArc:        |                          |                          | 
  
 
 #OnSwipe
 |         XML          |        JSON            |          DSL             |    Example               |
 |--------------------- |------------------------|--------------------------|--------------------------|
-|  dragScale           |                        |                          |                          |
-|  dragThreshold       |                        |                          |                          |
+|  dragScale           |    scale:              |                          |                          |
+|  dragThreshold       |    threshold:          |                          |                          |
 |  autoCompleteMode    |                        |                          |                          |
-|  maxVelocity         |                        |                          |                          |
-|  maxAcceleration     |                        |                          |                          |
-|  springMass          |                        |                          |                          |
-|  springStiffness     |                        |                          |                          |
-|  springDamping       |                        |                          |                          |
-|  springStopThreshold |                        |                          |                          |
-|  springBoundary      |                        |                          |                          |
-|  dragDirection       |                        |                          |                          |
-|  touchAnchorId       |                        |                          |                          |
-|  touchAnchorSide     |                        |                          |                          |
-|  rotationCenterId    |                        |                          |                          |
-|  touchRegionId       |                        |                          |                          |
-|  limitBoundsTo       |                        |                          |                          |
-|  nestedScrollFlags   |                        |                          |                          |
-|  moveWhenScrollAtTop |                        |                          |                          |
-|  onTouchUp           |                        |                          |                          |
+|  maxVelocity         |   maxVelocity:         |                          |                          |
+|  maxAcceleration     |   maxAccel:            |                          |                          |
+|  springMass          |   springMass:          |                          |                          |
+|  springStiffness     |  springStiffness:      |                          |                          |
+|  springDamping       |  springDamping:        |                          |                          |
+|  springStopThreshold |  stopThreshold:        |                          |                          |
+|  springBoundary      |  springBoundary:       |                          |                          |
+|  dragDirection       |   direction:           |                          |                          |
+|  touchAnchorId       |    anchor:             |                          |                          |
+|  touchAnchorSide     |    side:               |                          |                          |
+|  rotationCenterId    |  around:               |                          |                          |
+|  touchRegionId       |  N/A                   |                          |                          |
+|  limitBoundsTo       |   limitBounds:         |                          |                          |
+|  nestedScrollFlags   |    N/A                 |                          |                          |
+|  moveWhenScrollAtTop |   N/A                   |                          |                          |
+|  onTouchUp           |    touchUp:            |                          |                          |
  
 
 #OnClick
+N/A
 |         XML          |        JSON            |          DSL             |    Example               |
 |--------------------- |------------------------|--------------------------|--------------------------|
 |  targetId            |                        |                          |                          |
