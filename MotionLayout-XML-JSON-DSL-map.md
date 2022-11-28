@@ -22,7 +22,7 @@ MotionScene XML contains
 <include/>
 </MotionScene>
 ```               
-#Transition
+## Transition
 
 |         XML                 |        JSON            |          DSL             |    Example               |
 |---------------------------- |------------------------|--------------------------|--------------------------|
@@ -39,7 +39,7 @@ MotionScene XML contains
 |  pathMotionArc              |  pathMotionArc:        |                          |                          | 
  
 
-#OnSwipe
+## OnSwipe
 |         XML          |        JSON            |          DSL             |    Example               |
 |--------------------- |------------------------|--------------------------|--------------------------|
 |  dragScale           |    scale:              |                          |                          |
@@ -63,7 +63,7 @@ MotionScene XML contains
 |  onTouchUp           |    touchUp:            |                          |                          |
  
 
-#OnClick Not available 
+## OnClick: Not available 
  
 |         XML          |        JSON            |          DSL             |    Example               |
 |--------------------- |------------------------|--------------------------|--------------------------|
@@ -71,7 +71,7 @@ MotionScene XML contains
 |  clickAction         |                        |                          |                          |
 
 
-#KeyFrameSet
+## KeyFrameSet
 
 In XML KeyFrameSet is a container for:
 
@@ -81,7 +81,7 @@ In XML KeyFrameSet is a container for:
 * KeyTimeCycle - Modifies the rendering transform in cycles with respect to time
 * KeyTrigger - Use to trigger callback and ViewTransitions 
 
-#KeyPosition
+# KeyPosition
 
 JSON Syntax
 ```JSON5
@@ -117,7 +117,7 @@ JSON Syntax
 |  sizePercent         | Use sizeWidth & height |                          |                          |
 
 
-#KeyAttribute
+## KeyAttribute
 
 |         XML              |        JSON            |          DSL             |    Example               |
 |--------------------------|------------------------|--------------------------|--------------------------|
@@ -141,7 +141,7 @@ JSON Syntax
 |  android:translationY    | translationY:          |                          |                          |
 |  android:translationZ    | translationZ:          |                          |                          |
 
-#KeyCycle
+## KeyCycle
 
 |         XML              |        JSON            |          DSL             |    Example               |
 |--------------------------|------------------------|--------------------------|--------------------------|
@@ -170,9 +170,8 @@ JSON Syntax
 |  android:translationZ    | translationZ:          |                          |                          |
 
 
-#KeyTimeCycle
+## KeyTimeCycle: Not implemented in Compose
 
-**Not implemented in Compose**
 
 |         XML              |        JSON            |          DSL             |    Example               |
 |--------------------------|------------------------|--------------------------|--------------------------|
@@ -202,8 +201,8 @@ JSON Syntax
 
 
 
-#KeyTrigger
-Not implemented in Compose
+## KeyTrigger: Not implemented in Compose
+
 
 |         XML                     |        JSON            |          DSL             |    Example               |
 |---------------------------------|------------------------|--------------------------|--------------------------|
@@ -221,9 +220,7 @@ Not implemented in Compose
 |  motion_postLayoutCollision     |                        |                          |                          | 
 |  motion_triggerOnCollision      |                        |                          |                          | 
  
-#ViewTransition
-
-**Not implemented in Compose**
+## ViewTransition: Not implemented in Compose
  ```xml
     <declare-styleable name="ViewTransition">
         <attr name="android:id" />
