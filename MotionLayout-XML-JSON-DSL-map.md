@@ -73,76 +73,101 @@ MotionScene XML contains
 
 #KeyFrameSet
 
-In XML KeyFrameSet is a container for KeyAttribute, KeyCycle, and KeyTrigger.
+In XML KeyFrameSet is a container for:
+
+* KeyPosition - Modifies the layout size & position 
+* KeyAttribute  - Modifies the rendering Transform (scale, rotation etc.)
+* KeyCycle - Modifies the rendering transform in a cyclic with respect to progress
+* KeyTimeCycle - Modifies the rendering transform in cycles with respect to time
+* KeyTrigger - Use to trigger callback and ViewTransitions 
+
+#KeyPosition
+
+JSON Syntax
+```JSON5
+{
+  KeyFrames: {
+    KeyPositions: [
+      {
+         target:   ['id1'],
+         frames:   [25, 50, 75],
+         percentX: [0.2, 0.5, 0.8],
+         percentY: [0.2, 0.2, 0.8]
+       }
+     ],
+  }
+}
+
+```
+
+
+|         XML          |        JSON            |          DSL             |    Example               |
+|--------------------- |------------------------|--------------------------|--------------------------|
+|  keyPositionType     |  type:                 |                          |                          |
+|  percentX            |  percentX:             |                          |                          |
+|  percentY            |  percentY:             |                          |                          |
+|  percentWidth        |  percentWidth:         |                          |                          |
+|  percentHeight       |  percentHeight:        |                          |                          |
+|  framePosition       |   frames:              |                          |                          |
+|  motionTarget        |   target:              |                          |                          |
+|  transitionEasing    |  transitionEasing:     |                          |                          |
+|  pathMotionArc       |  pathMotionArc         |                          |                          |
+|  curveFit            |  curveFit:             |                          |                          |
+|  drawPath            |  N/A                   |                          |                          |
+|  sizePercent         | Use sizeWidth & height |                          |                          |
+
 
 #KeyAttribute
 
 |         XML              |        JSON            |          DSL             |    Example               |
 |--------------------------|------------------------|--------------------------|--------------------------|
-|  framePosition           |                        |                          |                          |
-|  motionTarget            |                        |                          |                          |
-|  transitionEasing        |                        |                          |                          |
-|  curveFit                |                        |                          |                          |
-|  motionProgress          |                        |                          |                          |
-|  android:alpha           |                        |                          |                          |
-|  android:elevation       |                        |                          |                          |
-|  android:rotation        |                        |                          |                          |
-|  android:rotationX       |                        |                          |                          |
-|  android:rotationY       |                        |                          |                          |
-|  android:transformPivotX |                        |                          |                          |
-|  android:transformPivotY |                        |                          |                          |
-|  transformPivotTarget    |                        |                          |                          |
-|  transitionPathRotate    |                        |                          |                          |
-|  android:scaleX          |                        |                          |                          |
-|  android:scaleY          |                        |                          |                          |
-|  android:translationX    |                        |                          |                          |
-|  android:translationY    |                        |                          |                          |
-|  android:translationZ    |                        |                          |                          |
-
-#KeyPosition
-
-|         XML          |        JSON            |          DSL             |    Example               |
-|--------------------- |------------------------|--------------------------|--------------------------|
-|  keyPositionType     |                        |                          |                          |
-|  percentX            |                        |                          |                          |
-|  percentY            |                        |                          |                          |
-|  percentWidth        |                        |                          |                          |
-|  percentHeight       |                        |                          |                          |
-|  framePosition       |                        |                          |                          |
-|  motionTarget        |                        |                          |                          |
-|  transitionEasing    |                        |                          |                          |
-|  pathMotionArc       |                        |                          |                          |
-|  curveFit            |                        |                          |                          |
-|  drawPath            |                        |                          |                          |
-|  sizePercent         |                        |                          |                          |
+|  framePosition           |    frames:             |                          |                          |
+|  motionTarget            |    target:             |                          |                          |
+|  transitionEasing        |   transitionEasing:    |                          |                          |
+|  curveFit                |   curveFit:            |                          |                          |
+|  motionProgress          |   N/A                  |                          |                          |
+|  android:alpha           |    alpha:              |                          |                          |
+|  android:elevation       |   N/A                  |                          |                          |
+|  android:rotation        |  rotationZ:            |                          |                          |
+|  android:rotationX       |  rotationX:            |                          |                          |
+|  android:rotationY       |  rotationY:            |                          |                          |
+|  android:transformPivotX |  N/A                   |                          |                          |
+|  android:transformPivotY |  N/A                   |                          |                          |
+|  transformPivotTarget    |  N/A                   |                          |                          |
+|  transitionPathRotate    |  N/A                   |                          |                          |
+|  android:scaleX          | scaleX:                |                          |                          |
+|  android:scaleY          | scaleY:                |                          |                          |
+|  android:translationX    | translationX:          |                          |                          |
+|  android:translationY    | translationY:          |                          |                          |
+|  android:translationZ    | translationZ:          |                          |                          |
 
 #KeyCycle
 
 |         XML              |        JSON            |          DSL             |    Example               |
 |--------------------------|------------------------|--------------------------|--------------------------|
-|  waveShape               |                        |                          |                          |
-|  wavePhase               |                        |                          |                          |
-|  wavePeriod              |                        |                          |                          |
-|  waveOffset              |                        |                          |                          |
-|  framePosition           |                        |                          |                          |
-|  motionTarget            |                        |                          |                          |
-|  transitionEasing        |                        |                          |                          |
-|  curveFit                |                        |                          |                          |
-|  motionProgress          |                        |                          |                          |
-|  android:alpha           |                        |                          |                          |
-|  android:elevation       |                        |                          |                          |
-|  android:rotation        |                        |                          |                          |
-|  android:rotationX       |                        |                          |                          |
-|  android:rotationY       |                        |                          |                          |
-|  android:transformPivotX |                        |                          |                          |
-|  android:transformPivotY |                        |                          |                          |
-|  transformPivotTarget    |                        |                          |                          |
-|  transitionPathRotate    |                        |                          |                          |
-|  android:scaleX          |                        |                          |                          |
-|  android:scaleY          |                        |                          |                          |
-|  android:translationX    |                        |                          |                          |
-|  android:translationY    |                        |                          |                          |
-|  android:translationZ    |                        |                          |                          |
+|  waveShape               |    shape:              |                          |                          |
+|  wavePhase               |    phase:              |                          |                          |
+|  wavePeriod              |    period:             |                          |                          |
+|  waveOffset              |    offset:             |                          |                          |
+|  framePosition           |    frames:             |                          |                          |
+|  motionTarget            |    target:             |                          |                          |
+|  transitionEasing        |    transitionEasing:   |                          |                          |
+|  curveFit                |    curveFit:           |                          |                          |
+|  motionProgress          |    N/A                 |                          |                          |
+|  android:alpha           |    N/A                 |                          |                          |
+|  android:elevation       |    N/A                 |                          |                          |
+|  android:rotation        |  rotationZ:            |                          |                          |
+|  android:rotationX       |  rotationX:            |                          |                          |
+|  android:rotationY       |  rotationY:            |                          |                          |
+|  android:transformPivotX |  N/A                   |                          |                          |
+|  android:transformPivotY |  N/A                   |                          |                          |
+|  transformPivotTarget    |  N/A                   |                          |                          |
+|  transitionPathRotate    |  N/A                   |                          |                          |
+|  android:scaleX          | scaleX:                |                          |                          |
+|  android:scaleY          | scaleY:                |                          |                          |
+|  android:translationX    | translationX:          |                          |                          |
+|  android:translationY    | translationY:          |                          |                          |
+|  android:translationZ    | translationZ:          |                          |                          |
 
 
 #KeyTimeCycle
