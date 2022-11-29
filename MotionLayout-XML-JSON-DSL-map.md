@@ -244,4 +244,4 @@ JSON Syntax
 ```
 # ConstraintSet
 
-See [ConstraintSet Table](https://github.com/androidx/constraintlayout/wiki/XML--to-JSON-and-DSL-for-ConstraintSet-attributes)
+See [ConstraintSet Table](XML--to-JSON-and-DSL-for-ConstraintSet-attributes)
