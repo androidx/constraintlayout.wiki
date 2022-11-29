@@ -42,25 +42,25 @@ MotionScene XML contains
 ## OnSwipe
 |         XML          |        JSON            |          DSL             |    Example               |
 |--------------------- |------------------------|--------------------------|--------------------------|
-|  dragScale           |    scale:              |                          |                          |
-|  dragThreshold       |    threshold:          |                          |                          |
-|  autoCompleteMode    |    mode:               |                          |                          |
-|  maxVelocity         |   maxVelocity:         |                          |                          |
-|  maxAcceleration     |   maxAccel:            |                          |                          |
-|  springMass          |   springMass:          |                          |                          |
-|  springStiffness     |  springStiffness:      |                          |                          |
-|  springDamping       |  springDamping:        |                          |                          |
-|  springStopThreshold |  stopThreshold:        |                          |                          |
-|  springBoundary      |  springBoundary:       |                          |                          |
-|  dragDirection       |   direction:           |                          |                          |
-|  touchAnchorId       |    anchor:             |                          |                          |
-|  touchAnchorSide     |    side:               |                          |                          |
-|  rotationCenterId    |  around:               |                          |                          |
-|  touchRegionId       |  N/A                   |                          |                          |
-|  limitBoundsTo       |   limitBounds:         |                          |                          |
-|  nestedScrollFlags   |    N/A                 |                          |                          |
-|  moveWhenScrollAtTop |   N/A                   |                          |                          |
-|  onTouchUp           |    touchUp:            |                          |                          |
+|  dragScale           |    scale:              | OnSwipe(scale=           |                          |
+|  dragThreshold       |    threshold:          | OnSwipe(springThreshold= |                          |
+|  autoCompleteMode    |    mode:               | OnSwipe(mode=            |                          |
+|  maxVelocity         |   maxVelocity:         | TBD                      |                          |
+|  maxAcceleration     |   maxAccel:            | TBD                      |                          |
+|  springMass          |   springMass:          | TBD                      |                          |
+|  springStiffness     |  springStiffness:      | TBD                      |                          |
+|  springDamping       |  springDamping:        | TBD                      |                          |
+|  springStopThreshold |  stopThreshold:        | TBD                      |                          |
+|  springBoundary      |  springBoundary:       | TBD                      |                          |
+|  dragDirection       |   direction:           | OnSwipe(direction=       |                          |
+|  touchAnchorId       |    anchor:             | OnSwipe(anchor=          |                          |
+|  touchAnchorSide     |    side:               | OnSwipe(side=            |                          |
+|  rotationCenterId    |  around:               | TBD                      |                          |
+|  touchRegionId       |  N/A                   | N/A                      |                          |
+|  limitBoundsTo       |   limitBounds:         | TBD                      |                          |
+|  nestedScrollFlags   |    N/A                 | N/A                      |                          |
+|  moveWhenScrollAtTop |   N/A                  | N/A                      |                          |
+|  onTouchUp           |    touchUp:            | OnSwipe(onTouchUp=       |                          |
  
 
 ## OnClick: Not available 
