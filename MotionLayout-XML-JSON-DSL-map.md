@@ -99,75 +99,76 @@ JSON Syntax
 }
 
 ```
+[KeyPositions DSL examples](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/motion/dsl/transition/KeyPositionsDsl.kt)
 
-
-|         XML          |        JSON            |          DSL             |    Example               |
-|--------------------- |------------------------|--------------------------|--------------------------|
-|  keyPositionType     |  type:                 |                          |                          |
-|  percentX            |  percentX:             |                          |                          |
-|  percentY            |  percentY:             |                          |                          |
-|  percentWidth        |  percentWidth:         |                          |                          |
-|  percentHeight       |  percentHeight:        |                          |                          |
-|  framePosition       |   frames:              |                          |                          |
-|  motionTarget        |   target:              |                          |                          |
-|  transitionEasing    |  transitionEasing:     |                          |                          |
-|  pathMotionArc       |  pathMotionArc         |                          |                          |
-|  curveFit            |  curveFit:             |                          |                          |
-|  drawPath            |  N/A                   |                          |                          |
-|  sizePercent         | Use sizeWidth & height |                          |                          |
+|         XML          |        JSON            |          DSL                    |    Example               |
+|--------------------- |------------------------|---------------------------------|--------------------------|
+|  keyPositionType     |  type:                 | keyPositions(){type=            |                          |
+|  percentX            |  percentX:             | ...ons(){frame(){percentX=      |                          |
+|  percentY            |  percentY:             | ...ons(){frame(){percentY=      |                          |
+|  percentWidth        |  percentWidth:         | ...ons(){frame(){percentWidth=  |                          |
+|  percentHeight       |  percentHeight:        | ...ons(){frame(){percentHeight= |                          |
+|  framePosition       |   frames:              | keyPositions(){frame(n)         |                          |
+|  motionTarget        |   target:              | keyPositions(id){               |                          |
+|  transitionEasing    |  transitionEasing:     | TBD                             |                          |
+|  pathMotionArc       |  pathMotionArc         | TBD                             |                          |
+|  curveFit            |  curveFit:             | ...ons(){frame(){curveFit=      |                          |
+|  drawPath            |  N/A                   | N/A                             |                          |
+|  sizePercent         | Use sizeWidth & height |  percentX=   , percentX=        |                          |
 
 
 ## KeyAttribute
+[DSL examples](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/motion/dsl/transition/KeyAttributesDsl.kt)
 
-|         XML              |        JSON            |          DSL             |    Example               |
-|--------------------------|------------------------|--------------------------|--------------------------|
-|  framePosition           |    frames:             |                          |                          |
-|  motionTarget            |    target:             |                          |                          |
-|  transitionEasing        |   transitionEasing:    |                          |                          |
-|  curveFit                |   curveFit:            |                          |                          |
-|  motionProgress          |   N/A                  |                          |                          |
-|  android:alpha           |    alpha:              |                          |                          |
-|  android:elevation       |   N/A                  |                          |                          |
-|  android:rotation        |  rotationZ:            |                          |                          |
-|  android:rotationX       |  rotationX:            |                          |                          |
-|  android:rotationY       |  rotationY:            |                          |                          |
-|  android:transformPivotX |  N/A                   |                          |                          |
-|  android:transformPivotY |  N/A                   |                          |                          |
-|  transformPivotTarget    |  N/A                   |                          |                          |
-|  transitionPathRotate    |  N/A                   |                          |                          |
-|  android:scaleX          | scaleX:                |                          |                          |
-|  android:scaleY          | scaleY:                |                          |                          |
-|  android:translationX    | translationX:          |                          |                          |
-|  android:translationY    | translationY:          |                          |                          |
-|  android:translationZ    | translationZ:          |                          |                          |
+|         XML              |        JSON            |          DSL                |    Example               |
+|--------------------------|------------------------|-----------------------------|--------------------------|
+|  motionTarget            |  target:               |keyAttributes(targets)       |                          |
+|  framePosition           |  frames:               |...utes(){frame(fno){        |                          |
+|  transitionEasing        |  transitionEasing:     | TBD                         |                          |
+|  curveFit                |  curveFit:             | TBD                         |                          |
+|  motionProgress          |  N/A                   | N/A                         |                          |
+|  android:alpha           |  alpha:                |...utes(){frame(){alpha=     |                          |
+|  android:elevation       |  N/A                   | N/A                         |                          |
+|  android:rotation        |  rotationZ:            |...utes(){frame(){rotationZ= |                          |
+|  android:rotationX       |  rotationX:            |...utes(){frame(){rotationX= |                          |
+|  android:rotationY       |  rotationY:            |...utes(){frame(){rotationY= |                          |
+|  android:transformPivotX |  TBD                   |  TBD                        |                          |
+|  android:transformPivotY |  TBD                   |  TBD                        |                          |
+|  transformPivotTarget    |  TBD                   |  TBD                        |                          |
+|  transitionPathRotate    |  TBD                   |  TBD                        |                          |
+|  android:scaleX          | scaleX:                |...utes(){frame(){rotationZ= |                          |
+|  android:scaleY          | scaleY:                |...utes(){frame(){rotationZ= |                          |
+|  android:translationX    | translationX:          |...utes(){frame(){rotationZ= |                          |
+|  android:translationY    | translationY:          |...utes(){frame(){rotationZ= |                          |
+|  android:translationZ    | translationZ:          |...utes(){frame(){rotationZ= |                          |
 
 ## KeyCycle
-
-|         XML              |        JSON            |          DSL             |    Example               |
-|--------------------------|------------------------|--------------------------|--------------------------|
-|  waveShape               |    shape:              |                          |                          |
-|  wavePhase               |    phase:              |                          |                          |
-|  wavePeriod              |    period:             |                          |                          |
-|  waveOffset              |    offset:             |                          |                          |
-|  framePosition           |    frames:             |                          |                          |
-|  motionTarget            |    target:             |                          |                          |
-|  transitionEasing        |    transitionEasing:   |                          |                          |
-|  curveFit                |    curveFit:           |                          |                          |
-|  motionProgress          |    N/A                 |                          |                          |
-|  android:alpha           |    N/A                 |                          |                          |
-|  android:elevation       |    N/A                 |                          |                          |
-|  android:rotation        |  rotationZ:            |                          |                          |
-|  android:rotationX       |  rotationX:            |                          |                          |
-|  android:rotationY       |  rotationY:            |                          |                          |
-|  android:transformPivotX |  N/A                   |                          |                          |
-|  android:transformPivotY |  N/A                   |                          |                          |
-|  transformPivotTarget    |  N/A                   |                          |                          |
-|  transitionPathRotate    |  N/A                   |                          |                          |
-|  android:scaleX          | scaleX:                |                          |                          |
-|  android:scaleY          | scaleY:                |                          |                          |
-|  android:translationX    | translationX:          |                          |                          |
-|  android:translationY    | translationY:          |                          |                          |
-|  android:translationZ    | translationZ:          |                          |                          |
+[KeyCycle DSL examples](https://github.com/androidx/constraintlayout/blob/main/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/motion/dsl/transition/KeyCyclesDsl.kt)
+|         XML              |        JSON            |          DSL                       |    Example               |
+|--------------------------|------------------------|------------------------------------|--------------------------|
+|  motionTarget            |    target:             | KeyCycles(targets)                 |                          |
+|  framePosition           |    frames:             | ...Cycles(){frame(fno){            |                          |
+|  waveShape               |    shape:              |  TBD                               |
+|  wavePhase               |    phase:              | ...cles(){frame(fno){phase=        |                          |
+|  wavePeriod              |    period:             | ...cles(){frame(fno){period=       |                          |
+|  waveOffset              |    offset:             | ...cles(){frame(fno){offset=       |                          |
+|  transitionEasing        |    transitionEasing:   |  TBD                               |                          |
+|  curveFit                |    curveFit:           |  TBD                               |                          |
+|  motionProgress          |    N/A                 |  N/A                               |                          |
+|  android:alpha           |    alpha:              |  ...cles(){frame(fno){alpha=       |                          |
+|  android:elevation       |    N/A                 |  N/A                               |                          |
+|  android:rotation        |  rotationZ:            | ...cles(){frame(fno){rotationZ=    |                          |
+|  android:rotationX       |  rotationX:            | ...cles(){frame(fno){rotationX=    |                          |
+|  android:rotationY       |  rotationY:            | ...cles(){frame(fno){rotationY=    |                          |
+|  android:transformPivotX |  N/A                   |  N/A                               |                          |
+|  android:transformPivotY |  N/A                   |  N/A                               |                          |
+|  transformPivotTarget    |  N/A                   |  N/A                               |                          |
+|  transitionPathRotate    |  TBD                   |  TBD                               |                          |
+|  android:scaleX          | scaleX:                | ...cles(){frame(fno){scaleX=       |                          |
+|  android:scaleY          | scaleY:                | ...cles(){frame(fno){scaleYc=      |                          |
+|  android:translationX    | translationX:          | ...cles(){frame(fno){translationX= |                          |
+|  android:translationY    | translationY:          | ...cles(){frame(fno){translationY= |                          |
+|  android:translationZ    | translationZ:          | ...cles(){frame(fno){translationZ= |                          |
 
 
 ## KeyTimeCycle: Not implemented in Compose
