@@ -26,9 +26,9 @@ MotionScene XML contains
 
 |         XML                 |        JSON            |          DSL             |    Example               |
 |---------------------------- |------------------------|--------------------------|--------------------------|
-|  android:id                 |                        |                          |                          |
-|  constraintSetStart         |       to:              |                          |                          |
-|  constraintSetEnd           |      From:             |                          |                          | 
+|  android:id                 |                        | transition(id, start, end) {} |  "default" [json](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarJson.kt#L78) [dsl](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarDsl.kt#L77)                         |
+|  constraintSetStart         |       to:              | transition(id, start, end) {} |   [json](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarJson.kt#L78) [dsl](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarDsl.kt#L77)                    |
+|  constraintSetEnd           |      From:             | transition(id, start, end) {} |    [json](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarJson.kt#L78) [dsl](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarDsl.kt#L77)                    | 
 |  transitionDisable          |   TBD                  |                          |                          | 
 |  layoutDuringTransition     |   N/A                  |                          |                          | 
 |  autoTransition             |   TBD                  |                          |                          | 
@@ -36,7 +36,7 @@ MotionScene XML contains
 |  duration                   |  duration              |                          |                          | 
 |  staggered                  |  staggered             |                          |                          | 
 |  transitionFlags            |  N/A                   |                          |                          | 
-|  pathMotionArc              |  pathMotionArc:        |                          |                          | 
+|  pathMotionArc              |  pathMotionArc:        |                          |   [json](https://github.com/androidx/constraintlayout/blob/789eb4ac3aa3f10be33ea4ac5ae7840c3c90d470/demoProjects/ExamplesComposeMotionLayout/app/src/main/java/com/example/examplescomposemotionlayout/CollapsingToolbarJson.kt#L80)                       | 
  
 
 ## OnSwipe
@@ -173,52 +173,52 @@ JSON Syntax
 ## KeyTimeCycle: Not implemented in Compose
 
 
-|         XML              |        JSON            |          DSL             |    Example               |
-|--------------------------|------------------------|--------------------------|--------------------------|
-|  waveShape               |                        |                          |                          |
-|  wavePhase               |                        |                          |                          |
-|  wavePeriod              |                        |                          |                          |
-|  waveOffset              |                        |                          |                          |
-|  framePosition           |                        |                          |                          |
-|  motionTarget            |                        |                          |                          |
-|  transitionEasing        |                        |                          |                          |
-|  curveFit                |                        |                          |                          |
-|  motionProgress          |                        |                          |                          |
-|  android:alpha           |                        |                          |                          |
-|  android:elevation       |                        |                          |                          |
-|  android:rotation        |                        |                          |                          |
-|  android:rotationX       |                        |                          |                          |
-|  android:rotationY       |                        |                          |                          |
-|  android:transformPivotX |                        |                          |                          |
-|  android:transformPivotY |                        |                          |                          |
-|  transformPivotTarget    |                        |                          |                          |
-|  transitionPathRotate    |                        |                          |                          |
-|  android:scaleX          |                        |                          |                          |
-|  android:scaleY          |                        |                          |                          |
-|  android:translationX    |                        |                          |                          |
-|  android:translationY    |                        |                          |                          |
-|  android:translationZ    |                        |                          |                          |
+|         XML              |  Example               |
+|--------------------------|------------------------|
+|  waveShape               |                        |
+|  wavePhase               |                        |
+|  wavePeriod              |                        |
+|  waveOffset              |                        |
+|  framePosition           |                        |
+|  motionTarget            |                        |
+|  transitionEasing        |                        |
+|  curveFit                |                        |
+|  motionProgress          |                        |
+|  android:alpha           |                        |
+|  android:elevation       |                        |
+|  android:rotation        |                        |
+|  android:rotationX       |                        |
+|  android:rotationY       |                        |
+|  android:transformPivotX |                        |
+|  android:transformPivotY |                        |
+|  transformPivotTarget    |                        |
+|  transitionPathRotate    |                        |
+|  android:scaleX          |                        |
+|  android:scaleY          |                        |
+|  android:translationX    |                        |
+|  android:translationY    |                        |
+|  android:translationZ    |                        |
 
 
 
 ## KeyTrigger: Not implemented in Compose
 
 
-|         XML                     |        JSON            |          DSL             |    Example               |
-|---------------------------------|------------------------|--------------------------|--------------------------|
-|  framePosition                  |                        |                          |                          | 
-|  motionTarget                   |                        |                          |                          | 
-|  triggerReceiver                |                        |                          |                          | 
-|  onNegativeCross                |                        |                          |                          | 
-|  onPositiveCross                |                        |                          |                          | 
-|  onCross                        |                        |                          |                          | 
-|  viewTransitionOnNegativeCross  |                        |                          |                          | 
-|  viewTransitionOnPositiveCross  |                        |                          |                          | 
-|  viewTransitionOnCross          |                        |                          |                          | 
-|  triggerSlack                   |                        |                          |                          | 
-|  triggerId                      |                        |                          |                          | 
-|  motion_postLayoutCollision     |                        |                          |                          | 
-|  motion_triggerOnCollision      |                        |                          |                          | 
+|         XML                     |    Example               |
+|---------------------------------|--------------------------|
+|  framePosition                  |                          | 
+|  motionTarget                   |                          | 
+|  triggerReceiver                |                          | 
+|  onNegativeCross                |                          | 
+|  onPositiveCross                |                          | 
+|  onCross                        |                          | 
+|  viewTransitionOnNegativeCross  |                          | 
+|  viewTransitionOnPositiveCross  |                          | 
+|  viewTransitionOnCross          |                          | 
+|  triggerSlack                   |                          | 
+|  triggerId                      |                          | 
+|  motion_postLayoutCollision     |                          | 
+|  motion_triggerOnCollision      |                          | 
  
 ## ViewTransition: Not implemented in Compose
  ```xml
