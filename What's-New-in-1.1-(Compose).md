@@ -28,6 +28,9 @@ Various examples can be found in [this project](https://github.com/androidx/cons
 ## Known Issues
 - Content may not remeasure properly if it doesn’t recompose together with the ConstraintLayout/MotionLayout parent.
 
+# New in Compose 1.1.0-alpha02
+## MotionLayout
+- Refactor out MotionLayout.kt classes [616](https://github.com/androidx/constraintlayout/pull/616)
 
 # New in Compose 1.1.0-alpha01
 ## MotionLayout
