@@ -40,7 +40,7 @@ Reversely, with the direction set to end, we will have:
 
 If the widgets dimensions change, the barrier will automatically move according to its direction to get the most extreme widget:
 
-   TBD ADD IMAGE
+   ![image](https://github.com/androidx/constraintlayout/blob/main/constraintlayout/constraintlayout/resources/images/barrier-adapt.png?raw=true)
 
 Other widgets can then be constrained to the barrier itself, instead of the individual widget. This allows a layout to automatically adapt on widget dimension changes (e.g. different languages will end up with different length for similar worlds).
 
