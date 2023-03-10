@@ -23,7 +23,7 @@ A typical constraint is “**_top.linkTo(title.bottom, 16.dp)_**” This says th
 ### Modifiers
 [Full Example](https://github.com/androidx/constraintlayout/blob/48e3e905e6467f1ffed1d33f11f41f1d1f5a1232/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test.kt#L391)
 
-```
+```kotlin
 @Composable
 public fun ScreenExample() {
    ConstraintLayout(
@@ -55,7 +55,7 @@ public fun ScreenExample() {
 ### ConstraintSet DSL
 [Full Example](https://github.com/androidx/constraintlayout/blob/48e3e905e6467f1ffed1d33f11f41f1d1f5a1232/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test.kt#L419)
 
-```
+```kotlin
 @Composable
 public fun ScreenExample2() {
    ConstraintLayout(
@@ -92,7 +92,7 @@ public fun ScreenExample2() {
 ### ConstraintSet JSON5
 [Full Example](https://github.com/androidx/constraintlayout/blob/48e3e905e6467f1ffed1d33f11f41f1d1f5a1232/projects/ComposeConstraintLayout/app/src/main/java/com/example/constraintlayout/test.kt#L452)
 
-```
+```kotlin
 @Composable
 public fun ScreenExample3() {
    ConstraintLayout(
@@ -133,7 +133,7 @@ A **ConstraintSet** in ConstraintLayout can be used to specify a layout that con
 ### Example 1
 **DSL**
 
-```
+```kotlin
 // create a constraintSet variable to be passed to ConstraintLayout
     val constraintSet = ConstraintSet {
         // create a reference for the Text and Button based on the Id
@@ -167,7 +167,7 @@ A **ConstraintSet** in ConstraintLayout can be used to specify a layout that con
 
 **JSON5**
 
-```
+```kotlin
 // create a constraintSet variable to be passed to ConstraintLayout
     val constraintSet = ConstraintSet("""
         {
@@ -222,7 +222,7 @@ See **Example 2** below for an example about how to create a basic animation wit
 ### Example 2
 **DSL**
 
-```
+```kotlin
 // Create a MotionScene to be passed to MotionLayout
     // A basic MotionScene contains two ConstrainSets (can be more) to indicate the starting layout
     // and the ending layout as well as a Transition between the ConstrainSets
@@ -255,7 +255,7 @@ See **Example 2** below for an example about how to create a basic animation wit
 ```
 
 **JSON5**
-```
+```kotlin
 // Create a MotionScene to be passed to MotionLayout
     val motionScene = MotionScene("""
         {
@@ -296,7 +296,7 @@ Adding the onSwipe behavior allows you to control gestures with swiping. Sample 
 ### Example3
 **DSL**
 
-```
+```kotlin
 defaultTransition(
             // specify the starting layout
             from = startConstraintSet,
@@ -314,7 +314,7 @@ defaultTransition(
 
 **JSON5**
 
-```
+```kotlin
 Transitions: {
            default: {
               from: 'startLayout',
@@ -352,7 +352,7 @@ Transitions: {
 
 ### Example 4
 **DSL**
-```
+```kotlin
 defaultTransition(
             // specify the starting layout
             from = startConstraintSet,
@@ -382,7 +382,7 @@ defaultTransition(
 ```
 
 **JSON5**
-```
+```kotlin
 Transitions: {
               default: {
                 // specify the starting layout
