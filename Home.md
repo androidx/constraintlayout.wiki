@@ -4,6 +4,7 @@ Welcome to the Constraintlayout wiki!
 
 ### [ConstraintLayout](https://developer.android.com/training/constraint-layout)
 
+
 * [ConstraintLayout tutorial](https://www.raywenderlich.com/9475-constraintlayout-tutorial-for-android-complex-layouts)
 
 
@@ -26,7 +27,9 @@ Welcome to the Constraintlayout wiki!
 * [Foldable Support](Foldable-Support)
 * [ViewTransition](ViewTransition)
 
+
 # ConstraintLayout Compose
+* [Quick Guide to ConstraintLayout and MotionLayout in Compose](https://github.com/androidx/constraintlayout/wiki/Quick-Guide-to-ConstraintLayout-and-MotionLayout-in-Compose)
 * [ConstraintLayout](Introduction-to-ConstraintLayout-in-Compose)
 * [DSL Syntax](Compose-ConstraintLayout-DSL-Syntax)
 * [JSON5 Syntax](ConstraintSet-JSON5-syntax)
