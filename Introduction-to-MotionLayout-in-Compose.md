@@ -133,5 +133,74 @@ public fun AttributesRotationXY() {
         }
     }
 }
-
 ```
+
+# OnSwipe 
+
+_(new for 1.1.0-alpha0)_
+
+OnSwipe allows you to easily drive a transition from a drag gesture.
+In the typical Structure of a MotionLayout
+
+```kotlin
+ ms =  MotionScene() {
+   start = constraintSet() {
+   }
+   end = constraintSet() {
+   }
+   transition(start,end,"default") {
+     onSwipe = OnSwipe(
+       anchor    = box,
+       direction = SwipeDirection.Right,
+       side      = SwipeSide.Left,
+       mode      = mode,
+       onTouchUp = touchUp
+   )
+  }
+  MotionLayout( motionSceen = ms) {...}
+```
+
+Adding this section allows you to control gestures with swiping.
+*    `anchor`          - The Composable you wish your finger to track
+*    `side`            - The side of the anchor Composable your finger will track
+*    `direction`       - direction of you motion
+*    `scale`           - a scale factor to magnify your motion
+*    `maxVelocity`     - The maximum speed you can make progress at (progress per second) 
+*    `maxAccel`        -  The maximum the system can accelerate progress changes (progress per second per second) 
+*    `mode`            - Spring or velocity mode. 
+*    `touchUp`         - What happens on lifting your finger
+*    `springMass`      - The mass of the Spring in spring mode
+*    `springStiffness` - The stiffness of the spring in spring mode
+*    `springDamping`   - The damping of the spring spring mode
+*    `stopThreshold`   - The speed threshold below which the animation is ended in spring mode
+*    `springBoundary`  - what happens when the spring hits the target (0 or 1) overshoot or bounce
+
+## Spring v. Velocity mode
+
+Spring mode simulates a spring pulling to the destination (0 or 1)
+Velocity mode brings you to rest at the destination
+* in under the _duration_ time
+* keeping the velocity below maxVelocity
+* moving such that it is continuous in change of velocity (no sudden jumps in speed)
+* with a maximum acceleration
+
+## possible values 
+
+(`defaults`)
+*    **anchor** : 'id'
+*    **side** : "`top`", 'left', 'right', 'bottom', 'middle', 'start", 'end'
+*    **direction** : `up`", "down", "left", "right", "start", "end"
+*    **scale** : `1.0`
+*    **maxVelocity** : `4.0`
+*    **maxAccel** : `1.2`
+*    **mode** : "`velocity`", "spring"
+*    **touchUp** : "`autocomplete`", "toStart", "toEnd", "stop", "decelerate", "decelerateComplete", "neverCompleteStart", "neverCompleteEnd"
+*    **springMass** : `1.0`
+*    **springStiffness** : `400`
+*    **springDamping** : `10`
+*    **stopThreshold** : `0.01`
+*    **springBoundary** : "`overshoot`", "bounceStart", "bounceEnd", "bounceBoth"
+
+Notes:
+It sometimes does not matter if you specify opposite directions (such as up or down) when you specify an anchor because 
+anchor maps the drag to the direct motion of the anchor in that direction. 
