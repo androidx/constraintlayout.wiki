@@ -44,6 +44,7 @@ fun MotionLayout(
 
 e.g:
 ```kotlin
+// DSL
 transition = transition(name="forward", to=startState, from=nextState) {
             keyAttributes(slot0, slot1, slot2) {
                 frame(50) {
@@ -52,6 +53,7 @@ transition = transition(name="forward", to=startState, from=nextState) {
                 }
             }
         }
+// JSON
 transition = Transition("""
             {
               KeyFrames: {
