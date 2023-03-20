@@ -38,7 +38,7 @@ Welcome to the Constraintlayout wiki!
 # MotionLayout Compose
 * [MotionLayout](Introduction-to-MotionLayout-in-Compose)
 * [MotionLayout JSON Syntax](Compose-MotionLayout-JSON-Syntax)
-* [MotionLayout DSL Syntax](Compose-MotionLayout-DSL-Syntax)
+* [MotionLayout _**DSL**_ Syntax](Compose-MotionLayout-DSL-Syntax) (NEW)
 * [MotionLayout-XML-JSON-DSL-map](MotionLayout-XML-JSON-DSL-map)
 
 # Releases
