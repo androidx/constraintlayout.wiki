@@ -6,7 +6,8 @@ MotionLayout's core engine allows you to interpolate between two constraintSet W
 ```
 <SideNote:
 The full MotionLayout has many features (See ConstraintLayout 2.1)
-The first release of MotionLayout in ConstraintLayoutCompose 1.0 focuses on a limited subset using the json syntax.
+The first release of MotionLayout in ConstraintLayoutCompose 1.0 had a limited subset using the json syntax.
+The current 1.1.0 has DSL and JSON support 
 The hope is that users will provide feedback to allow us to tailor the API to developer needs. 
 ```
 
@@ -72,7 +73,7 @@ transition = Transition("""
 
 # MotionScene 
 
-Currently MotionScene Only supports a json syntax
+MotionScene Only supports a json syntax in 1.0 and 1.1.0 supports DSL
 [MotionScene JSON syntax ](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax#overview)
 
 
