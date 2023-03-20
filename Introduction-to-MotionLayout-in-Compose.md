@@ -73,9 +73,11 @@ transition = Transition("""
 
 # MotionScene 
 
-MotionScene Only supports a json syntax in 1.0 and 1.1.0 supports DSL
-[MotionScene JSON syntax ](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax#overview)
+MotionScene only supports a JSON syntax in 1.0.0
 
+MotionScene supports DSL & JSON in 1.1.0
+* [MotionScene JSON syntax ](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-JSON-Syntax#overview)
+* [Compose MotionLayout DSL Syntax](https://github.com/androidx/constraintlayout/wiki/Compose-MotionLayout-DSL-Syntax)
 
 ```Kotlin
 @Preview(group = "motion8")
