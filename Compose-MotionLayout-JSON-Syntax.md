@@ -1,6 +1,7 @@
 # Overview
 
-This is an early release of MotionLayout. Our first emphasis is on developing the JSON syntax. Eventually we will support direct implementation in Kotlin.
+MotionLayout in ConstraintLayout-Compose 1.0.0 only support a JSON syntax.
+MotionLayout in ConstraintLayout-Compose 1.1.0 support DSL & JSON syntax.
 The Functionality operates identically to the 2.1 MotionLayout equivalent. 
  
 # Basic Sections
