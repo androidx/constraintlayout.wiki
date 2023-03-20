@@ -41,10 +41,17 @@ fun MotionLayout(
 ```
 
 # Transition 
-Currently Transition Only supports a Transition String
 
 e.g:
 ```kotlin
+transition = transition(name="forward", to=startState, from=nextState) {
+            keyAttributes(slot0, slot1, slot2) {
+                frame(50) {
+                    scaleX = .3f
+                    scaleY = .3f
+                }
+            }
+        }
 transition = Transition("""
             {
               KeyFrames: {
